@@ -1,0 +1,2508 @@
+[
+  {
+    "filename": "DJI_20260116104939_0001_V_航点1.JPG",
+    "path": "巡检图片/DJI_20260116104939_0001_V_航点1.JPG",
+    "waypoint": 1,
+    "timestamp": "20260116104939",
+    "sequence": "0001"
+  },
+  {
+    "filename": "DJI_20260116104947_0002_V_航点2.JPG",
+    "path": "巡检图片/DJI_20260116104947_0002_V_航点2.JPG",
+    "waypoint": 2,
+    "timestamp": "20260116104947",
+    "sequence": "0002"
+  },
+  {
+    "filename": "DJI_20260116104955_0003_V_航点3.JPG",
+    "path": "巡检图片/DJI_20260116104955_0003_V_航点3.JPG",
+    "waypoint": 3,
+    "timestamp": "20260116104955",
+    "sequence": "0003"
+  },
+  {
+    "filename": "DJI_20260116105003_0004_V_航点4.JPG",
+    "path": "巡检图片/DJI_20260116105003_0004_V_航点4.JPG",
+    "waypoint": 4,
+    "timestamp": "20260116105003",
+    "sequence": "0004"
+  },
+  {
+    "filename": "DJI_20260116105008_0005_V_航点5.JPG",
+    "path": "巡检图片/DJI_20260116105008_0005_V_航点5.JPG",
+    "waypoint": 5,
+    "timestamp": "20260116105008",
+    "sequence": "0005"
+  },
+  {
+    "filename": "DJI_20260116105018_0006_V_航点6.JPG",
+    "path": "巡检图片/DJI_20260116105018_0006_V_航点6.JPG",
+    "waypoint": 6,
+    "timestamp": "20260116105018",
+    "sequence": "0006"
+  },
+  {
+    "filename": "DJI_20260116105025_0007_V_航点7.JPG",
+    "path": "巡检图片/DJI_20260116105025_0007_V_航点7.JPG",
+    "waypoint": 7,
+    "timestamp": "20260116105025",
+    "sequence": "0007"
+  },
+  {
+    "filename": "DJI_20260116105033_0008_V_航点8.JPG",
+    "path": "巡检图片/DJI_20260116105033_0008_V_航点8.JPG",
+    "waypoint": 8,
+    "timestamp": "20260116105033",
+    "sequence": "0008"
+  },
+  {
+    "filename": "DJI_20260116105040_0009_V_航点9.JPG",
+    "path": "巡检图片/DJI_20260116105040_0009_V_航点9.JPG",
+    "waypoint": 9,
+    "timestamp": "20260116105040",
+    "sequence": "0009"
+  },
+  {
+    "filename": "DJI_20260116105049_0010_V_航点10.JPG",
+    "path": "巡检图片/DJI_20260116105049_0010_V_航点10.JPG",
+    "waypoint": 10,
+    "timestamp": "20260116105049",
+    "sequence": "0010"
+  },
+  {
+    "filename": "DJI_20260116105058_0011_V_航点11.JPG",
+    "path": "巡检图片/DJI_20260116105058_0011_V_航点11.JPG",
+    "waypoint": 11,
+    "timestamp": "20260116105058",
+    "sequence": "0011"
+  },
+  {
+    "filename": "DJI_20260116105106_0012_V_航点12.JPG",
+    "path": "巡检图片/DJI_20260116105106_0012_V_航点12.JPG",
+    "waypoint": 12,
+    "timestamp": "20260116105106",
+    "sequence": "0012"
+  },
+  {
+    "filename": "DJI_20260116105115_0013_V_航点13.JPG",
+    "path": "巡检图片/DJI_20260116105115_0013_V_航点13.JPG",
+    "waypoint": 13,
+    "timestamp": "20260116105115",
+    "sequence": "0013"
+  },
+  {
+    "filename": "DJI_20260116105124_0014_V_航点14.JPG",
+    "path": "巡检图片/DJI_20260116105124_0014_V_航点14.JPG",
+    "waypoint": 14,
+    "timestamp": "20260116105124",
+    "sequence": "0014"
+  },
+  {
+    "filename": "DJI_20260116105132_0015_V_航点15.JPG",
+    "path": "巡检图片/DJI_20260116105132_0015_V_航点15.JPG",
+    "waypoint": 15,
+    "timestamp": "20260116105132",
+    "sequence": "0015"
+  },
+  {
+    "filename": "DJI_20260116105140_0016_V_航点16.JPG",
+    "path": "巡检图片/DJI_20260116105140_0016_V_航点16.JPG",
+    "waypoint": 16,
+    "timestamp": "20260116105140",
+    "sequence": "0016"
+  },
+  {
+    "filename": "DJI_20260116105149_0017_V_航点17.JPG",
+    "path": "巡检图片/DJI_20260116105149_0017_V_航点17.JPG",
+    "waypoint": 17,
+    "timestamp": "20260116105149",
+    "sequence": "0017"
+  },
+  {
+    "filename": "DJI_20260116105158_0018_V_航点18.JPG",
+    "path": "巡检图片/DJI_20260116105158_0018_V_航点18.JPG",
+    "waypoint": 18,
+    "timestamp": "20260116105158",
+    "sequence": "0018"
+  },
+  {
+    "filename": "DJI_20260116105206_0019_V_航点19.JPG",
+    "path": "巡检图片/DJI_20260116105206_0019_V_航点19.JPG",
+    "waypoint": 19,
+    "timestamp": "20260116105206",
+    "sequence": "0019"
+  },
+  {
+    "filename": "DJI_20260116105215_0020_V_航点20.JPG",
+    "path": "巡检图片/DJI_20260116105215_0020_V_航点20.JPG",
+    "waypoint": 20,
+    "timestamp": "20260116105215",
+    "sequence": "0020"
+  },
+  {
+    "filename": "DJI_20260116105223_0021_V_航点21.JPG",
+    "path": "巡检图片/DJI_20260116105223_0021_V_航点21.JPG",
+    "waypoint": 21,
+    "timestamp": "20260116105223",
+    "sequence": "0021"
+  },
+  {
+    "filename": "DJI_20260116105232_0022_V_航点22.JPG",
+    "path": "巡检图片/DJI_20260116105232_0022_V_航点22.JPG",
+    "waypoint": 22,
+    "timestamp": "20260116105232",
+    "sequence": "0022"
+  },
+  {
+    "filename": "DJI_20260116105240_0023_V_航点23.JPG",
+    "path": "巡检图片/DJI_20260116105240_0023_V_航点23.JPG",
+    "waypoint": 23,
+    "timestamp": "20260116105240",
+    "sequence": "0023"
+  },
+  {
+    "filename": "DJI_20260116105249_0024_V_航点24.JPG",
+    "path": "巡检图片/DJI_20260116105249_0024_V_航点24.JPG",
+    "waypoint": 24,
+    "timestamp": "20260116105249",
+    "sequence": "0024"
+  },
+  {
+    "filename": "DJI_20260116105258_0025_V_航点25.JPG",
+    "path": "巡检图片/DJI_20260116105258_0025_V_航点25.JPG",
+    "waypoint": 25,
+    "timestamp": "20260116105258",
+    "sequence": "0025"
+  },
+  {
+    "filename": "DJI_20260116105306_0026_V_航点26.JPG",
+    "path": "巡检图片/DJI_20260116105306_0026_V_航点26.JPG",
+    "waypoint": 26,
+    "timestamp": "20260116105306",
+    "sequence": "0026"
+  },
+  {
+    "filename": "DJI_20260116105316_0027_V_航点27.JPG",
+    "path": "巡检图片/DJI_20260116105316_0027_V_航点27.JPG",
+    "waypoint": 27,
+    "timestamp": "20260116105316",
+    "sequence": "0027"
+  },
+  {
+    "filename": "DJI_20260116105327_0028_V_航点28.JPG",
+    "path": "巡检图片/DJI_20260116105327_0028_V_航点28.JPG",
+    "waypoint": 28,
+    "timestamp": "20260116105327",
+    "sequence": "0028"
+  },
+  {
+    "filename": "DJI_20260116105336_0029_V_航点29.JPG",
+    "path": "巡检图片/DJI_20260116105336_0029_V_航点29.JPG",
+    "waypoint": 29,
+    "timestamp": "20260116105336",
+    "sequence": "0029"
+  },
+  {
+    "filename": "DJI_20260116105348_0030_V_航点30.JPG",
+    "path": "巡检图片/DJI_20260116105348_0030_V_航点30.JPG",
+    "waypoint": 30,
+    "timestamp": "20260116105348",
+    "sequence": "0030"
+  },
+  {
+    "filename": "DJI_20260116105355_0031_V_航点31.JPG",
+    "path": "巡检图片/DJI_20260116105355_0031_V_航点31.JPG",
+    "waypoint": 31,
+    "timestamp": "20260116105355",
+    "sequence": "0031"
+  },
+  {
+    "filename": "DJI_20260116105404_0032_V_航点32.JPG",
+    "path": "巡检图片/DJI_20260116105404_0032_V_航点32.JPG",
+    "waypoint": 32,
+    "timestamp": "20260116105404",
+    "sequence": "0032"
+  },
+  {
+    "filename": "DJI_20260116105414_0033_V_航点33.JPG",
+    "path": "巡检图片/DJI_20260116105414_0033_V_航点33.JPG",
+    "waypoint": 33,
+    "timestamp": "20260116105414",
+    "sequence": "0033"
+  },
+  {
+    "filename": "DJI_20260116105427_0034_V_航点34.JPG",
+    "path": "巡检图片/DJI_20260116105427_0034_V_航点34.JPG",
+    "waypoint": 34,
+    "timestamp": "20260116105427",
+    "sequence": "0034"
+  },
+  {
+    "filename": "DJI_20260116105435_0035_V_航点35.JPG",
+    "path": "巡检图片/DJI_20260116105435_0035_V_航点35.JPG",
+    "waypoint": 35,
+    "timestamp": "20260116105435",
+    "sequence": "0035"
+  },
+  {
+    "filename": "DJI_20260116105442_0036_V_航点36.JPG",
+    "path": "巡检图片/DJI_20260116105442_0036_V_航点36.JPG",
+    "waypoint": 36,
+    "timestamp": "20260116105442",
+    "sequence": "0036"
+  },
+  {
+    "filename": "DJI_20260116105452_0037_V_航点37.JPG",
+    "path": "巡检图片/DJI_20260116105452_0037_V_航点37.JPG",
+    "waypoint": 37,
+    "timestamp": "20260116105452",
+    "sequence": "0037"
+  },
+  {
+    "filename": "DJI_20260116105501_0038_V_航点38.JPG",
+    "path": "巡检图片/DJI_20260116105501_0038_V_航点38.JPG",
+    "waypoint": 38,
+    "timestamp": "20260116105501",
+    "sequence": "0038"
+  },
+  {
+    "filename": "DJI_20260116105511_0039_V_航点39.JPG",
+    "path": "巡检图片/DJI_20260116105511_0039_V_航点39.JPG",
+    "waypoint": 39,
+    "timestamp": "20260116105511",
+    "sequence": "0039"
+  },
+  {
+    "filename": "DJI_20260116105522_0040_V_航点40.JPG",
+    "path": "巡检图片/DJI_20260116105522_0040_V_航点40.JPG",
+    "waypoint": 40,
+    "timestamp": "20260116105522",
+    "sequence": "0040"
+  },
+  {
+    "filename": "DJI_20260116105530_0041_V_航点41.JPG",
+    "path": "巡检图片/DJI_20260116105530_0041_V_航点41.JPG",
+    "waypoint": 41,
+    "timestamp": "20260116105530",
+    "sequence": "0041"
+  },
+  {
+    "filename": "DJI_20260116105540_0042_V_航点42.JPG",
+    "path": "巡检图片/DJI_20260116105540_0042_V_航点42.JPG",
+    "waypoint": 42,
+    "timestamp": "20260116105540",
+    "sequence": "0042"
+  },
+  {
+    "filename": "DJI_20260116105549_0043_V_航点43.JPG",
+    "path": "巡检图片/DJI_20260116105549_0043_V_航点43.JPG",
+    "waypoint": 43,
+    "timestamp": "20260116105549",
+    "sequence": "0043"
+  },
+  {
+    "filename": "DJI_20260116105557_0044_V_航点44.JPG",
+    "path": "巡检图片/DJI_20260116105557_0044_V_航点44.JPG",
+    "waypoint": 44,
+    "timestamp": "20260116105557",
+    "sequence": "0044"
+  },
+  {
+    "filename": "DJI_20260116105604_0045_V_航点45.JPG",
+    "path": "巡检图片/DJI_20260116105604_0045_V_航点45.JPG",
+    "waypoint": 45,
+    "timestamp": "20260116105604",
+    "sequence": "0045"
+  },
+  {
+    "filename": "DJI_20260116105611_0046_V_航点46.JPG",
+    "path": "巡检图片/DJI_20260116105611_0046_V_航点46.JPG",
+    "waypoint": 46,
+    "timestamp": "20260116105611",
+    "sequence": "0046"
+  },
+  {
+    "filename": "DJI_20260116105620_0047_V_航点47.JPG",
+    "path": "巡检图片/DJI_20260116105620_0047_V_航点47.JPG",
+    "waypoint": 47,
+    "timestamp": "20260116105620",
+    "sequence": "0047"
+  },
+  {
+    "filename": "DJI_20260116105629_0048_V_航点48.JPG",
+    "path": "巡检图片/DJI_20260116105629_0048_V_航点48.JPG",
+    "waypoint": 48,
+    "timestamp": "20260116105629",
+    "sequence": "0048"
+  },
+  {
+    "filename": "DJI_20260116105638_0049_V_航点49.JPG",
+    "path": "巡检图片/DJI_20260116105638_0049_V_航点49.JPG",
+    "waypoint": 49,
+    "timestamp": "20260116105638",
+    "sequence": "0049"
+  },
+  {
+    "filename": "DJI_20260116105649_0050_V_航点50.JPG",
+    "path": "巡检图片/DJI_20260116105649_0050_V_航点50.JPG",
+    "waypoint": 50,
+    "timestamp": "20260116105649",
+    "sequence": "0050"
+  },
+  {
+    "filename": "DJI_20260116105700_0051_V_航点51.JPG",
+    "path": "巡检图片/DJI_20260116105700_0051_V_航点51.JPG",
+    "waypoint": 51,
+    "timestamp": "20260116105700",
+    "sequence": "0051"
+  },
+  {
+    "filename": "DJI_20260116105709_0052_V_航点52.JPG",
+    "path": "巡检图片/DJI_20260116105709_0052_V_航点52.JPG",
+    "waypoint": 52,
+    "timestamp": "20260116105709",
+    "sequence": "0052"
+  },
+  {
+    "filename": "DJI_20260116105718_0053_V_航点53.JPG",
+    "path": "巡检图片/DJI_20260116105718_0053_V_航点53.JPG",
+    "waypoint": 53,
+    "timestamp": "20260116105718",
+    "sequence": "0053"
+  },
+  {
+    "filename": "DJI_20260116105729_0054_V_航点54.JPG",
+    "path": "巡检图片/DJI_20260116105729_0054_V_航点54.JPG",
+    "waypoint": 54,
+    "timestamp": "20260116105729",
+    "sequence": "0054"
+  },
+  {
+    "filename": "DJI_20260116105738_0055_V_航点55.JPG",
+    "path": "巡检图片/DJI_20260116105738_0055_V_航点55.JPG",
+    "waypoint": 55,
+    "timestamp": "20260116105738",
+    "sequence": "0055"
+  },
+  {
+    "filename": "DJI_20260116105746_0056_V_航点56.JPG",
+    "path": "巡检图片/DJI_20260116105746_0056_V_航点56.JPG",
+    "waypoint": 56,
+    "timestamp": "20260116105746",
+    "sequence": "0056"
+  },
+  {
+    "filename": "DJI_20260116105754_0057_V_航点57.JPG",
+    "path": "巡检图片/DJI_20260116105754_0057_V_航点57.JPG",
+    "waypoint": 57,
+    "timestamp": "20260116105754",
+    "sequence": "0057"
+  },
+  {
+    "filename": "DJI_20260116105802_0058_V_航点58.JPG",
+    "path": "巡检图片/DJI_20260116105802_0058_V_航点58.JPG",
+    "waypoint": 58,
+    "timestamp": "20260116105802",
+    "sequence": "0058"
+  },
+  {
+    "filename": "DJI_20260116105808_0059_V_航点59.JPG",
+    "path": "巡检图片/DJI_20260116105808_0059_V_航点59.JPG",
+    "waypoint": 59,
+    "timestamp": "20260116105808",
+    "sequence": "0059"
+  },
+  {
+    "filename": "DJI_20260116105816_0060_V_航点60.JPG",
+    "path": "巡检图片/DJI_20260116105816_0060_V_航点60.JPG",
+    "waypoint": 60,
+    "timestamp": "20260116105816",
+    "sequence": "0060"
+  },
+  {
+    "filename": "DJI_20260116105824_0061_V_航点61.JPG",
+    "path": "巡检图片/DJI_20260116105824_0061_V_航点61.JPG",
+    "waypoint": 61,
+    "timestamp": "20260116105824",
+    "sequence": "0061"
+  },
+  {
+    "filename": "DJI_20260116105833_0062_V_航点62.JPG",
+    "path": "巡检图片/DJI_20260116105833_0062_V_航点62.JPG",
+    "waypoint": 62,
+    "timestamp": "20260116105833",
+    "sequence": "0062"
+  },
+  {
+    "filename": "DJI_20260116105841_0063_V_航点63.JPG",
+    "path": "巡检图片/DJI_20260116105841_0063_V_航点63.JPG",
+    "waypoint": 63,
+    "timestamp": "20260116105841",
+    "sequence": "0063"
+  },
+  {
+    "filename": "DJI_20260116105849_0064_V_航点64.JPG",
+    "path": "巡检图片/DJI_20260116105849_0064_V_航点64.JPG",
+    "waypoint": 64,
+    "timestamp": "20260116105849",
+    "sequence": "0064"
+  },
+  {
+    "filename": "DJI_20260116105858_0065_V_航点65.JPG",
+    "path": "巡检图片/DJI_20260116105858_0065_V_航点65.JPG",
+    "waypoint": 65,
+    "timestamp": "20260116105858",
+    "sequence": "0065"
+  },
+  {
+    "filename": "DJI_20260116105907_0066_V_航点66.JPG",
+    "path": "巡检图片/DJI_20260116105907_0066_V_航点66.JPG",
+    "waypoint": 66,
+    "timestamp": "20260116105907",
+    "sequence": "0066"
+  },
+  {
+    "filename": "DJI_20260116105919_0067_V_航点67.JPG",
+    "path": "巡检图片/DJI_20260116105919_0067_V_航点67.JPG",
+    "waypoint": 67,
+    "timestamp": "20260116105919",
+    "sequence": "0067"
+  },
+  {
+    "filename": "DJI_20260116105928_0068_V_航点68.JPG",
+    "path": "巡检图片/DJI_20260116105928_0068_V_航点68.JPG",
+    "waypoint": 68,
+    "timestamp": "20260116105928",
+    "sequence": "0068"
+  },
+  {
+    "filename": "DJI_20260116105936_0069_V_航点69.JPG",
+    "path": "巡检图片/DJI_20260116105936_0069_V_航点69.JPG",
+    "waypoint": 69,
+    "timestamp": "20260116105936",
+    "sequence": "0069"
+  },
+  {
+    "filename": "DJI_20260116105943_0070_V_航点70.JPG",
+    "path": "巡检图片/DJI_20260116105943_0070_V_航点70.JPG",
+    "waypoint": 70,
+    "timestamp": "20260116105943",
+    "sequence": "0070"
+  },
+  {
+    "filename": "DJI_20260116105952_0071_V_航点71.JPG",
+    "path": "巡检图片/DJI_20260116105952_0071_V_航点71.JPG",
+    "waypoint": 71,
+    "timestamp": "20260116105952",
+    "sequence": "0071"
+  },
+  {
+    "filename": "DJI_20260116105959_0072_V_航点72.JPG",
+    "path": "巡检图片/DJI_20260116105959_0072_V_航点72.JPG",
+    "waypoint": 72,
+    "timestamp": "20260116105959",
+    "sequence": "0072"
+  },
+  {
+    "filename": "DJI_20260116110007_0073_V_航点73.JPG",
+    "path": "巡检图片/DJI_20260116110007_0073_V_航点73.JPG",
+    "waypoint": 73,
+    "timestamp": "20260116110007",
+    "sequence": "0073"
+  },
+  {
+    "filename": "DJI_20260116110014_0074_V_航点74.JPG",
+    "path": "巡检图片/DJI_20260116110014_0074_V_航点74.JPG",
+    "waypoint": 74,
+    "timestamp": "20260116110014",
+    "sequence": "0074"
+  },
+  {
+    "filename": "DJI_20260116110025_0075_V_航点75.JPG",
+    "path": "巡检图片/DJI_20260116110025_0075_V_航点75.JPG",
+    "waypoint": 75,
+    "timestamp": "20260116110025",
+    "sequence": "0075"
+  },
+  {
+    "filename": "DJI_20260116110033_0076_V_航点76.JPG",
+    "path": "巡检图片/DJI_20260116110033_0076_V_航点76.JPG",
+    "waypoint": 76,
+    "timestamp": "20260116110033",
+    "sequence": "0076"
+  },
+  {
+    "filename": "DJI_20260116110043_0077_V_航点77.JPG",
+    "path": "巡检图片/DJI_20260116110043_0077_V_航点77.JPG",
+    "waypoint": 77,
+    "timestamp": "20260116110043",
+    "sequence": "0077"
+  },
+  {
+    "filename": "DJI_20260116110053_0078_V_航点78.JPG",
+    "path": "巡检图片/DJI_20260116110053_0078_V_航点78.JPG",
+    "waypoint": 78,
+    "timestamp": "20260116110053",
+    "sequence": "0078"
+  },
+  {
+    "filename": "DJI_20260116110103_0079_V_航点79.JPG",
+    "path": "巡检图片/DJI_20260116110103_0079_V_航点79.JPG",
+    "waypoint": 79,
+    "timestamp": "20260116110103",
+    "sequence": "0079"
+  },
+  {
+    "filename": "DJI_20260116110110_0080_V_航点80.JPG",
+    "path": "巡检图片/DJI_20260116110110_0080_V_航点80.JPG",
+    "waypoint": 80,
+    "timestamp": "20260116110110",
+    "sequence": "0080"
+  },
+  {
+    "filename": "DJI_20260116110118_0081_V_航点81.JPG",
+    "path": "巡检图片/DJI_20260116110118_0081_V_航点81.JPG",
+    "waypoint": 81,
+    "timestamp": "20260116110118",
+    "sequence": "0081"
+  },
+  {
+    "filename": "DJI_20260116110127_0082_V_航点82.JPG",
+    "path": "巡检图片/DJI_20260116110127_0082_V_航点82.JPG",
+    "waypoint": 82,
+    "timestamp": "20260116110127",
+    "sequence": "0082"
+  },
+  {
+    "filename": "DJI_20260116110135_0083_V_航点83.JPG",
+    "path": "巡检图片/DJI_20260116110135_0083_V_航点83.JPG",
+    "waypoint": 83,
+    "timestamp": "20260116110135",
+    "sequence": "0083"
+  },
+  {
+    "filename": "DJI_20260116110144_0084_V_航点84.JPG",
+    "path": "巡检图片/DJI_20260116110144_0084_V_航点84.JPG",
+    "waypoint": 84,
+    "timestamp": "20260116110144",
+    "sequence": "0084"
+  },
+  {
+    "filename": "DJI_20260116110154_0085_V_航点85.JPG",
+    "path": "巡检图片/DJI_20260116110154_0085_V_航点85.JPG",
+    "waypoint": 85,
+    "timestamp": "20260116110154",
+    "sequence": "0085"
+  },
+  {
+    "filename": "DJI_20260116110204_0086_V_航点86.JPG",
+    "path": "巡检图片/DJI_20260116110204_0086_V_航点86.JPG",
+    "waypoint": 86,
+    "timestamp": "20260116110204",
+    "sequence": "0086"
+  },
+  {
+    "filename": "DJI_20260116110213_0087_V_航点87.JPG",
+    "path": "巡检图片/DJI_20260116110213_0087_V_航点87.JPG",
+    "waypoint": 87,
+    "timestamp": "20260116110213",
+    "sequence": "0087"
+  },
+  {
+    "filename": "DJI_20260116110223_0088_V_航点88.JPG",
+    "path": "巡检图片/DJI_20260116110223_0088_V_航点88.JPG",
+    "waypoint": 88,
+    "timestamp": "20260116110223",
+    "sequence": "0088"
+  },
+  {
+    "filename": "DJI_20260116110231_0089_V_航点89.JPG",
+    "path": "巡检图片/DJI_20260116110231_0089_V_航点89.JPG",
+    "waypoint": 89,
+    "timestamp": "20260116110231",
+    "sequence": "0089"
+  },
+  {
+    "filename": "DJI_20260116110243_0090_V_航点90.JPG",
+    "path": "巡检图片/DJI_20260116110243_0090_V_航点90.JPG",
+    "waypoint": 90,
+    "timestamp": "20260116110243",
+    "sequence": "0090"
+  },
+  {
+    "filename": "DJI_20260116110251_0091_V_航点91.JPG",
+    "path": "巡检图片/DJI_20260116110251_0091_V_航点91.JPG",
+    "waypoint": 91,
+    "timestamp": "20260116110251",
+    "sequence": "0091"
+  },
+  {
+    "filename": "DJI_20260116110302_0092_V_航点92.JPG",
+    "path": "巡检图片/DJI_20260116110302_0092_V_航点92.JPG",
+    "waypoint": 92,
+    "timestamp": "20260116110302",
+    "sequence": "0092"
+  },
+  {
+    "filename": "DJI_20260116110310_0093_V_航点93.JPG",
+    "path": "巡检图片/DJI_20260116110310_0093_V_航点93.JPG",
+    "waypoint": 93,
+    "timestamp": "20260116110310",
+    "sequence": "0093"
+  },
+  {
+    "filename": "DJI_20260116110319_0094_V_航点94.JPG",
+    "path": "巡检图片/DJI_20260116110319_0094_V_航点94.JPG",
+    "waypoint": 94,
+    "timestamp": "20260116110319",
+    "sequence": "0094"
+  },
+  {
+    "filename": "DJI_20260116110330_0095_V_航点95.JPG",
+    "path": "巡检图片/DJI_20260116110330_0095_V_航点95.JPG",
+    "waypoint": 95,
+    "timestamp": "20260116110330",
+    "sequence": "0095"
+  },
+  {
+    "filename": "DJI_20260116110341_0096_V_航点96.JPG",
+    "path": "巡检图片/DJI_20260116110341_0096_V_航点96.JPG",
+    "waypoint": 96,
+    "timestamp": "20260116110341",
+    "sequence": "0096"
+  },
+  {
+    "filename": "DJI_20260116110352_0097_V_航点97.JPG",
+    "path": "巡检图片/DJI_20260116110352_0097_V_航点97.JPG",
+    "waypoint": 97,
+    "timestamp": "20260116110352",
+    "sequence": "0097"
+  },
+  {
+    "filename": "DJI_20260116110403_0098_V_航点98.JPG",
+    "path": "巡检图片/DJI_20260116110403_0098_V_航点98.JPG",
+    "waypoint": 98,
+    "timestamp": "20260116110403",
+    "sequence": "0098"
+  },
+  {
+    "filename": "DJI_20260116110414_0099_V_航点99.JPG",
+    "path": "巡检图片/DJI_20260116110414_0099_V_航点99.JPG",
+    "waypoint": 99,
+    "timestamp": "20260116110414",
+    "sequence": "0099"
+  },
+  {
+    "filename": "DJI_20260116110422_0100_V_航点100.JPG",
+    "path": "巡检图片/DJI_20260116110422_0100_V_航点100.JPG",
+    "waypoint": 100,
+    "timestamp": "20260116110422",
+    "sequence": "0100"
+  },
+  {
+    "filename": "DJI_20260116110433_0101_V_航点101.JPG",
+    "path": "巡检图片/DJI_20260116110433_0101_V_航点101.JPG",
+    "waypoint": 101,
+    "timestamp": "20260116110433",
+    "sequence": "0101"
+  },
+  {
+    "filename": "DJI_20260116110442_0102_V_航点102.JPG",
+    "path": "巡检图片/DJI_20260116110442_0102_V_航点102.JPG",
+    "waypoint": 102,
+    "timestamp": "20260116110442",
+    "sequence": "0102"
+  },
+  {
+    "filename": "DJI_20260116110450_0103_V_航点103.JPG",
+    "path": "巡检图片/DJI_20260116110450_0103_V_航点103.JPG",
+    "waypoint": 103,
+    "timestamp": "20260116110450",
+    "sequence": "0103"
+  },
+  {
+    "filename": "DJI_20260116110937_0001_V_航点104.JPG",
+    "path": "巡检图片/DJI_20260116110937_0001_V_航点104.JPG",
+    "waypoint": 104,
+    "timestamp": "20260116110937",
+    "sequence": "0001"
+  },
+  {
+    "filename": "DJI_20260116110945_0002_V_航点105.JPG",
+    "path": "巡检图片/DJI_20260116110945_0002_V_航点105.JPG",
+    "waypoint": 105,
+    "timestamp": "20260116110945",
+    "sequence": "0002"
+  },
+  {
+    "filename": "DJI_20260116110953_0003_V_航点106.JPG",
+    "path": "巡检图片/DJI_20260116110953_0003_V_航点106.JPG",
+    "waypoint": 106,
+    "timestamp": "20260116110953",
+    "sequence": "0003"
+  },
+  {
+    "filename": "DJI_20260116111001_0004_V_航点107.JPG",
+    "path": "巡检图片/DJI_20260116111001_0004_V_航点107.JPG",
+    "waypoint": 107,
+    "timestamp": "20260116111001",
+    "sequence": "0004"
+  },
+  {
+    "filename": "DJI_20260116111012_0005_V_航点108.JPG",
+    "path": "巡检图片/DJI_20260116111012_0005_V_航点108.JPG",
+    "waypoint": 108,
+    "timestamp": "20260116111012",
+    "sequence": "0005"
+  },
+  {
+    "filename": "DJI_20260116111021_0006_V_航点109.JPG",
+    "path": "巡检图片/DJI_20260116111021_0006_V_航点109.JPG",
+    "waypoint": 109,
+    "timestamp": "20260116111021",
+    "sequence": "0006"
+  },
+  {
+    "filename": "DJI_20260116111032_0007_V_航点110.JPG",
+    "path": "巡检图片/DJI_20260116111032_0007_V_航点110.JPG",
+    "waypoint": 110,
+    "timestamp": "20260116111032",
+    "sequence": "0007"
+  },
+  {
+    "filename": "DJI_20260116111041_0008_V_航点111.JPG",
+    "path": "巡检图片/DJI_20260116111041_0008_V_航点111.JPG",
+    "waypoint": 111,
+    "timestamp": "20260116111041",
+    "sequence": "0008"
+  },
+  {
+    "filename": "DJI_20260116111052_0009_V_航点112.JPG",
+    "path": "巡检图片/DJI_20260116111052_0009_V_航点112.JPG",
+    "waypoint": 112,
+    "timestamp": "20260116111052",
+    "sequence": "0009"
+  },
+  {
+    "filename": "DJI_20260116111100_0010_V_航点113.JPG",
+    "path": "巡检图片/DJI_20260116111100_0010_V_航点113.JPG",
+    "waypoint": 113,
+    "timestamp": "20260116111100",
+    "sequence": "0010"
+  },
+  {
+    "filename": "DJI_20260116111109_0011_V_航点114.JPG",
+    "path": "巡检图片/DJI_20260116111109_0011_V_航点114.JPG",
+    "waypoint": 114,
+    "timestamp": "20260116111109",
+    "sequence": "0011"
+  },
+  {
+    "filename": "DJI_20260116111119_0012_V_航点115.JPG",
+    "path": "巡检图片/DJI_20260116111119_0012_V_航点115.JPG",
+    "waypoint": 115,
+    "timestamp": "20260116111119",
+    "sequence": "0012"
+  },
+  {
+    "filename": "DJI_20260116111126_0013_V_航点116.JPG",
+    "path": "巡检图片/DJI_20260116111126_0013_V_航点116.JPG",
+    "waypoint": 116,
+    "timestamp": "20260116111126",
+    "sequence": "0013"
+  },
+  {
+    "filename": "DJI_20260116111134_0014_V_航点117.JPG",
+    "path": "巡检图片/DJI_20260116111134_0014_V_航点117.JPG",
+    "waypoint": 117,
+    "timestamp": "20260116111134",
+    "sequence": "0014"
+  },
+  {
+    "filename": "DJI_20260116111141_0015_V_航点118.JPG",
+    "path": "巡检图片/DJI_20260116111141_0015_V_航点118.JPG",
+    "waypoint": 118,
+    "timestamp": "20260116111141",
+    "sequence": "0015"
+  },
+  {
+    "filename": "DJI_20260116111150_0016_V_航点119.JPG",
+    "path": "巡检图片/DJI_20260116111150_0016_V_航点119.JPG",
+    "waypoint": 119,
+    "timestamp": "20260116111150",
+    "sequence": "0016"
+  },
+  {
+    "filename": "DJI_20260116111200_0017_V_航点120.JPG",
+    "path": "巡检图片/DJI_20260116111200_0017_V_航点120.JPG",
+    "waypoint": 120,
+    "timestamp": "20260116111200",
+    "sequence": "0017"
+  },
+  {
+    "filename": "DJI_20260116111208_0018_V_航点121.JPG",
+    "path": "巡检图片/DJI_20260116111208_0018_V_航点121.JPG",
+    "waypoint": 121,
+    "timestamp": "20260116111208",
+    "sequence": "0018"
+  },
+  {
+    "filename": "DJI_20260116111215_0019_V_航点122.JPG",
+    "path": "巡检图片/DJI_20260116111215_0019_V_航点122.JPG",
+    "waypoint": 122,
+    "timestamp": "20260116111215",
+    "sequence": "0019"
+  },
+  {
+    "filename": "DJI_20260116111224_0020_V_航点123.JPG",
+    "path": "巡检图片/DJI_20260116111224_0020_V_航点123.JPG",
+    "waypoint": 123,
+    "timestamp": "20260116111224",
+    "sequence": "0020"
+  },
+  {
+    "filename": "DJI_20260116111234_0021_V_航点124.JPG",
+    "path": "巡检图片/DJI_20260116111234_0021_V_航点124.JPG",
+    "waypoint": 124,
+    "timestamp": "20260116111234",
+    "sequence": "0021"
+  },
+  {
+    "filename": "DJI_20260116111242_0022_V_航点125.JPG",
+    "path": "巡检图片/DJI_20260116111242_0022_V_航点125.JPG",
+    "waypoint": 125,
+    "timestamp": "20260116111242",
+    "sequence": "0022"
+  },
+  {
+    "filename": "DJI_20260116111252_0023_V_航点126.JPG",
+    "path": "巡检图片/DJI_20260116111252_0023_V_航点126.JPG",
+    "waypoint": 126,
+    "timestamp": "20260116111252",
+    "sequence": "0023"
+  },
+  {
+    "filename": "DJI_20260116111301_0024_V_航点127.JPG",
+    "path": "巡检图片/DJI_20260116111301_0024_V_航点127.JPG",
+    "waypoint": 127,
+    "timestamp": "20260116111301",
+    "sequence": "0024"
+  },
+  {
+    "filename": "DJI_20260116111310_0025_V_航点128.JPG",
+    "path": "巡检图片/DJI_20260116111310_0025_V_航点128.JPG",
+    "waypoint": 128,
+    "timestamp": "20260116111310",
+    "sequence": "0025"
+  },
+  {
+    "filename": "DJI_20260116111319_0026_V_航点129.JPG",
+    "path": "巡检图片/DJI_20260116111319_0026_V_航点129.JPG",
+    "waypoint": 129,
+    "timestamp": "20260116111319",
+    "sequence": "0026"
+  },
+  {
+    "filename": "DJI_20260116111327_0027_V_航点130.JPG",
+    "path": "巡检图片/DJI_20260116111327_0027_V_航点130.JPG",
+    "waypoint": 130,
+    "timestamp": "20260116111327",
+    "sequence": "0027"
+  },
+  {
+    "filename": "DJI_20260116111337_0028_V_航点131.JPG",
+    "path": "巡检图片/DJI_20260116111337_0028_V_航点131.JPG",
+    "waypoint": 131,
+    "timestamp": "20260116111337",
+    "sequence": "0028"
+  },
+  {
+    "filename": "DJI_20260116111345_0029_V_航点132.JPG",
+    "path": "巡检图片/DJI_20260116111345_0029_V_航点132.JPG",
+    "waypoint": 132,
+    "timestamp": "20260116111345",
+    "sequence": "0029"
+  },
+  {
+    "filename": "DJI_20260116111353_0030_V_航点133.JPG",
+    "path": "巡检图片/DJI_20260116111353_0030_V_航点133.JPG",
+    "waypoint": 133,
+    "timestamp": "20260116111353",
+    "sequence": "0030"
+  },
+  {
+    "filename": "DJI_20260116111402_0031_V_航点134.JPG",
+    "path": "巡检图片/DJI_20260116111402_0031_V_航点134.JPG",
+    "waypoint": 134,
+    "timestamp": "20260116111402",
+    "sequence": "0031"
+  },
+  {
+    "filename": "DJI_20260116111411_0032_V_航点135.JPG",
+    "path": "巡检图片/DJI_20260116111411_0032_V_航点135.JPG",
+    "waypoint": 135,
+    "timestamp": "20260116111411",
+    "sequence": "0032"
+  },
+  {
+    "filename": "DJI_20260116111421_0033_V_航点136.JPG",
+    "path": "巡检图片/DJI_20260116111421_0033_V_航点136.JPG",
+    "waypoint": 136,
+    "timestamp": "20260116111421",
+    "sequence": "0033"
+  },
+  {
+    "filename": "DJI_20260116111430_0034_V_航点137.JPG",
+    "path": "巡检图片/DJI_20260116111430_0034_V_航点137.JPG",
+    "waypoint": 137,
+    "timestamp": "20260116111430",
+    "sequence": "0034"
+  },
+  {
+    "filename": "DJI_20260116111438_0035_V_航点138.JPG",
+    "path": "巡检图片/DJI_20260116111438_0035_V_航点138.JPG",
+    "waypoint": 138,
+    "timestamp": "20260116111438",
+    "sequence": "0035"
+  },
+  {
+    "filename": "DJI_20260116111446_0036_V_航点139.JPG",
+    "path": "巡检图片/DJI_20260116111446_0036_V_航点139.JPG",
+    "waypoint": 139,
+    "timestamp": "20260116111446",
+    "sequence": "0036"
+  },
+  {
+    "filename": "DJI_20260116111455_0037_V_航点140.JPG",
+    "path": "巡检图片/DJI_20260116111455_0037_V_航点140.JPG",
+    "waypoint": 140,
+    "timestamp": "20260116111455",
+    "sequence": "0037"
+  },
+  {
+    "filename": "DJI_20260116111506_0038_V_航点141.JPG",
+    "path": "巡检图片/DJI_20260116111506_0038_V_航点141.JPG",
+    "waypoint": 141,
+    "timestamp": "20260116111506",
+    "sequence": "0038"
+  },
+  {
+    "filename": "DJI_20260116111515_0039_V_航点142.JPG",
+    "path": "巡检图片/DJI_20260116111515_0039_V_航点142.JPG",
+    "waypoint": 142,
+    "timestamp": "20260116111515",
+    "sequence": "0039"
+  },
+  {
+    "filename": "DJI_20260116111522_0040_V_航点143.JPG",
+    "path": "巡检图片/DJI_20260116111522_0040_V_航点143.JPG",
+    "waypoint": 143,
+    "timestamp": "20260116111522",
+    "sequence": "0040"
+  },
+  {
+    "filename": "DJI_20260116111530_0041_V_航点144.JPG",
+    "path": "巡检图片/DJI_20260116111530_0041_V_航点144.JPG",
+    "waypoint": 144,
+    "timestamp": "20260116111530",
+    "sequence": "0041"
+  },
+  {
+    "filename": "DJI_20260116111538_0042_V_航点145.JPG",
+    "path": "巡检图片/DJI_20260116111538_0042_V_航点145.JPG",
+    "waypoint": 145,
+    "timestamp": "20260116111538",
+    "sequence": "0042"
+  },
+  {
+    "filename": "DJI_20260116111548_0043_V_航点146.JPG",
+    "path": "巡检图片/DJI_20260116111548_0043_V_航点146.JPG",
+    "waypoint": 146,
+    "timestamp": "20260116111548",
+    "sequence": "0043"
+  },
+  {
+    "filename": "DJI_20260116111558_0044_V_航点147.JPG",
+    "path": "巡检图片/DJI_20260116111558_0044_V_航点147.JPG",
+    "waypoint": 147,
+    "timestamp": "20260116111558",
+    "sequence": "0044"
+  },
+  {
+    "filename": "DJI_20260116111606_0045_V_航点148.JPG",
+    "path": "巡检图片/DJI_20260116111606_0045_V_航点148.JPG",
+    "waypoint": 148,
+    "timestamp": "20260116111606",
+    "sequence": "0045"
+  },
+  {
+    "filename": "DJI_20260116111616_0046_V_航点149.JPG",
+    "path": "巡检图片/DJI_20260116111616_0046_V_航点149.JPG",
+    "waypoint": 149,
+    "timestamp": "20260116111616",
+    "sequence": "0046"
+  },
+  {
+    "filename": "DJI_20260116111625_0047_V_航点150.JPG",
+    "path": "巡检图片/DJI_20260116111625_0047_V_航点150.JPG",
+    "waypoint": 150,
+    "timestamp": "20260116111625",
+    "sequence": "0047"
+  },
+  {
+    "filename": "DJI_20260116111634_0048_V_航点151.JPG",
+    "path": "巡检图片/DJI_20260116111634_0048_V_航点151.JPG",
+    "waypoint": 151,
+    "timestamp": "20260116111634",
+    "sequence": "0048"
+  },
+  {
+    "filename": "DJI_20260116111644_0049_V_航点152.JPG",
+    "path": "巡检图片/DJI_20260116111644_0049_V_航点152.JPG",
+    "waypoint": 152,
+    "timestamp": "20260116111644",
+    "sequence": "0049"
+  },
+  {
+    "filename": "DJI_20260116111652_0050_V_航点153.JPG",
+    "path": "巡检图片/DJI_20260116111652_0050_V_航点153.JPG",
+    "waypoint": 153,
+    "timestamp": "20260116111652",
+    "sequence": "0050"
+  },
+  {
+    "filename": "DJI_20260116111700_0051_V_航点154.JPG",
+    "path": "巡检图片/DJI_20260116111700_0051_V_航点154.JPG",
+    "waypoint": 154,
+    "timestamp": "20260116111700",
+    "sequence": "0051"
+  },
+  {
+    "filename": "DJI_20260116111708_0052_V_航点155.JPG",
+    "path": "巡检图片/DJI_20260116111708_0052_V_航点155.JPG",
+    "waypoint": 155,
+    "timestamp": "20260116111708",
+    "sequence": "0052"
+  },
+  {
+    "filename": "DJI_20260116111716_0053_V_航点156.JPG",
+    "path": "巡检图片/DJI_20260116111716_0053_V_航点156.JPG",
+    "waypoint": 156,
+    "timestamp": "20260116111716",
+    "sequence": "0053"
+  },
+  {
+    "filename": "DJI_20260116111727_0054_V_航点157.JPG",
+    "path": "巡检图片/DJI_20260116111727_0054_V_航点157.JPG",
+    "waypoint": 157,
+    "timestamp": "20260116111727",
+    "sequence": "0054"
+  },
+  {
+    "filename": "DJI_20260116111734_0055_V_航点158.JPG",
+    "path": "巡检图片/DJI_20260116111734_0055_V_航点158.JPG",
+    "waypoint": 158,
+    "timestamp": "20260116111734",
+    "sequence": "0055"
+  },
+  {
+    "filename": "DJI_20260116111743_0056_V_航点159.JPG",
+    "path": "巡检图片/DJI_20260116111743_0056_V_航点159.JPG",
+    "waypoint": 159,
+    "timestamp": "20260116111743",
+    "sequence": "0056"
+  },
+  {
+    "filename": "DJI_20260116111753_0057_V_航点160.JPG",
+    "path": "巡检图片/DJI_20260116111753_0057_V_航点160.JPG",
+    "waypoint": 160,
+    "timestamp": "20260116111753",
+    "sequence": "0057"
+  },
+  {
+    "filename": "DJI_20260116111801_0058_V_航点161.JPG",
+    "path": "巡检图片/DJI_20260116111801_0058_V_航点161.JPG",
+    "waypoint": 161,
+    "timestamp": "20260116111801",
+    "sequence": "0058"
+  },
+  {
+    "filename": "DJI_20260116111809_0059_V_航点162.JPG",
+    "path": "巡检图片/DJI_20260116111809_0059_V_航点162.JPG",
+    "waypoint": 162,
+    "timestamp": "20260116111809",
+    "sequence": "0059"
+  },
+  {
+    "filename": "DJI_20260116111817_0060_V_航点163.JPG",
+    "path": "巡检图片/DJI_20260116111817_0060_V_航点163.JPG",
+    "waypoint": 163,
+    "timestamp": "20260116111817",
+    "sequence": "0060"
+  },
+  {
+    "filename": "DJI_20260116111825_0061_V_航点164.JPG",
+    "path": "巡检图片/DJI_20260116111825_0061_V_航点164.JPG",
+    "waypoint": 164,
+    "timestamp": "20260116111825",
+    "sequence": "0061"
+  },
+  {
+    "filename": "DJI_20260116111834_0062_V_航点165.JPG",
+    "path": "巡检图片/DJI_20260116111834_0062_V_航点165.JPG",
+    "waypoint": 165,
+    "timestamp": "20260116111834",
+    "sequence": "0062"
+  },
+  {
+    "filename": "DJI_20260116111842_0063_V_航点166.JPG",
+    "path": "巡检图片/DJI_20260116111842_0063_V_航点166.JPG",
+    "waypoint": 166,
+    "timestamp": "20260116111842",
+    "sequence": "0063"
+  },
+  {
+    "filename": "DJI_20260116111850_0064_V_航点167.JPG",
+    "path": "巡检图片/DJI_20260116111850_0064_V_航点167.JPG",
+    "waypoint": 167,
+    "timestamp": "20260116111850",
+    "sequence": "0064"
+  },
+  {
+    "filename": "DJI_20260116111858_0065_V_航点168.JPG",
+    "path": "巡检图片/DJI_20260116111858_0065_V_航点168.JPG",
+    "waypoint": 168,
+    "timestamp": "20260116111858",
+    "sequence": "0065"
+  },
+  {
+    "filename": "DJI_20260116111909_0066_V_航点169.JPG",
+    "path": "巡检图片/DJI_20260116111909_0066_V_航点169.JPG",
+    "waypoint": 169,
+    "timestamp": "20260116111909",
+    "sequence": "0066"
+  },
+  {
+    "filename": "DJI_20260116111949_0067_V_航点170.JPG",
+    "path": "巡检图片/DJI_20260116111949_0067_V_航点170.JPG",
+    "waypoint": 170,
+    "timestamp": "20260116111949",
+    "sequence": "0067"
+  },
+  {
+    "filename": "DJI_20260116112000_0068_V_航点171.JPG",
+    "path": "巡检图片/DJI_20260116112000_0068_V_航点171.JPG",
+    "waypoint": 171,
+    "timestamp": "20260116112000",
+    "sequence": "0068"
+  },
+  {
+    "filename": "DJI_20260116112008_0069_V_航点172.JPG",
+    "path": "巡检图片/DJI_20260116112008_0069_V_航点172.JPG",
+    "waypoint": 172,
+    "timestamp": "20260116112008",
+    "sequence": "0069"
+  },
+  {
+    "filename": "DJI_20260116112018_0070_V_航点173.JPG",
+    "path": "巡检图片/DJI_20260116112018_0070_V_航点173.JPG",
+    "waypoint": 173,
+    "timestamp": "20260116112018",
+    "sequence": "0070"
+  },
+  {
+    "filename": "DJI_20260116112027_0071_V_航点174.JPG",
+    "path": "巡检图片/DJI_20260116112027_0071_V_航点174.JPG",
+    "waypoint": 174,
+    "timestamp": "20260116112027",
+    "sequence": "0071"
+  },
+  {
+    "filename": "DJI_20260116112035_0072_V_航点175.JPG",
+    "path": "巡检图片/DJI_20260116112035_0072_V_航点175.JPG",
+    "waypoint": 175,
+    "timestamp": "20260116112035",
+    "sequence": "0072"
+  },
+  {
+    "filename": "DJI_20260116112044_0073_V_航点176.JPG",
+    "path": "巡检图片/DJI_20260116112044_0073_V_航点176.JPG",
+    "waypoint": 176,
+    "timestamp": "20260116112044",
+    "sequence": "0073"
+  },
+  {
+    "filename": "DJI_20260116112053_0074_V_航点177.JPG",
+    "path": "巡检图片/DJI_20260116112053_0074_V_航点177.JPG",
+    "waypoint": 177,
+    "timestamp": "20260116112053",
+    "sequence": "0074"
+  },
+  {
+    "filename": "DJI_20260116112101_0075_V_航点178.JPG",
+    "path": "巡检图片/DJI_20260116112101_0075_V_航点178.JPG",
+    "waypoint": 178,
+    "timestamp": "20260116112101",
+    "sequence": "0075"
+  },
+  {
+    "filename": "DJI_20260116112110_0076_V_航点179.JPG",
+    "path": "巡检图片/DJI_20260116112110_0076_V_航点179.JPG",
+    "waypoint": 179,
+    "timestamp": "20260116112110",
+    "sequence": "0076"
+  },
+  {
+    "filename": "DJI_20260116112120_0077_V_航点180.JPG",
+    "path": "巡检图片/DJI_20260116112120_0077_V_航点180.JPG",
+    "waypoint": 180,
+    "timestamp": "20260116112120",
+    "sequence": "0077"
+  },
+  {
+    "filename": "DJI_20260116112130_0078_V_航点181.JPG",
+    "path": "巡检图片/DJI_20260116112130_0078_V_航点181.JPG",
+    "waypoint": 181,
+    "timestamp": "20260116112130",
+    "sequence": "0078"
+  },
+  {
+    "filename": "DJI_20260116112137_0079_V_航点182.JPG",
+    "path": "巡检图片/DJI_20260116112137_0079_V_航点182.JPG",
+    "waypoint": 182,
+    "timestamp": "20260116112137",
+    "sequence": "0079"
+  },
+  {
+    "filename": "DJI_20260116112146_0080_V_航点183.JPG",
+    "path": "巡检图片/DJI_20260116112146_0080_V_航点183.JPG",
+    "waypoint": 183,
+    "timestamp": "20260116112146",
+    "sequence": "0080"
+  },
+  {
+    "filename": "DJI_20260116112154_0081_V_航点184.JPG",
+    "path": "巡检图片/DJI_20260116112154_0081_V_航点184.JPG",
+    "waypoint": 184,
+    "timestamp": "20260116112154",
+    "sequence": "0081"
+  },
+  {
+    "filename": "DJI_20260116112203_0082_V_航点185.JPG",
+    "path": "巡检图片/DJI_20260116112203_0082_V_航点185.JPG",
+    "waypoint": 185,
+    "timestamp": "20260116112203",
+    "sequence": "0082"
+  },
+  {
+    "filename": "DJI_20260116112212_0083_V_航点186.JPG",
+    "path": "巡检图片/DJI_20260116112212_0083_V_航点186.JPG",
+    "waypoint": 186,
+    "timestamp": "20260116112212",
+    "sequence": "0083"
+  },
+  {
+    "filename": "DJI_20260116112222_0084_V_航点187.JPG",
+    "path": "巡检图片/DJI_20260116112222_0084_V_航点187.JPG",
+    "waypoint": 187,
+    "timestamp": "20260116112222",
+    "sequence": "0084"
+  },
+  {
+    "filename": "DJI_20260116112231_0085_V_航点188.JPG",
+    "path": "巡检图片/DJI_20260116112231_0085_V_航点188.JPG",
+    "waypoint": 188,
+    "timestamp": "20260116112231",
+    "sequence": "0085"
+  },
+  {
+    "filename": "DJI_20260116112243_0086_V_航点189.JPG",
+    "path": "巡检图片/DJI_20260116112243_0086_V_航点189.JPG",
+    "waypoint": 189,
+    "timestamp": "20260116112243",
+    "sequence": "0086"
+  },
+  {
+    "filename": "DJI_20260116112256_0087_V_航点190.JPG",
+    "path": "巡检图片/DJI_20260116112256_0087_V_航点190.JPG",
+    "waypoint": 190,
+    "timestamp": "20260116112256",
+    "sequence": "0087"
+  },
+  {
+    "filename": "DJI_20260116112304_0088_V_航点191.JPG",
+    "path": "巡检图片/DJI_20260116112304_0088_V_航点191.JPG",
+    "waypoint": 191,
+    "timestamp": "20260116112304",
+    "sequence": "0088"
+  },
+  {
+    "filename": "DJI_20260116112312_0089_V_航点192.JPG",
+    "path": "巡检图片/DJI_20260116112312_0089_V_航点192.JPG",
+    "waypoint": 192,
+    "timestamp": "20260116112312",
+    "sequence": "0089"
+  },
+  {
+    "filename": "DJI_20260116112320_0090_V_航点193.JPG",
+    "path": "巡检图片/DJI_20260116112320_0090_V_航点193.JPG",
+    "waypoint": 193,
+    "timestamp": "20260116112320",
+    "sequence": "0090"
+  },
+  {
+    "filename": "DJI_20260116112330_0091_V_航点194.JPG",
+    "path": "巡检图片/DJI_20260116112330_0091_V_航点194.JPG",
+    "waypoint": 194,
+    "timestamp": "20260116112330",
+    "sequence": "0091"
+  },
+  {
+    "filename": "DJI_20260116112339_0092_V_航点195.JPG",
+    "path": "巡检图片/DJI_20260116112339_0092_V_航点195.JPG",
+    "waypoint": 195,
+    "timestamp": "20260116112339",
+    "sequence": "0092"
+  },
+  {
+    "filename": "DJI_20260116112348_0093_V_航点196.JPG",
+    "path": "巡检图片/DJI_20260116112348_0093_V_航点196.JPG",
+    "waypoint": 196,
+    "timestamp": "20260116112348",
+    "sequence": "0093"
+  },
+  {
+    "filename": "DJI_20260116112357_0094_V_航点197.JPG",
+    "path": "巡检图片/DJI_20260116112357_0094_V_航点197.JPG",
+    "waypoint": 197,
+    "timestamp": "20260116112357",
+    "sequence": "0094"
+  },
+  {
+    "filename": "DJI_20260116112408_0095_V_航点198.JPG",
+    "path": "巡检图片/DJI_20260116112408_0095_V_航点198.JPG",
+    "waypoint": 198,
+    "timestamp": "20260116112408",
+    "sequence": "0095"
+  },
+  {
+    "filename": "DJI_20260116112419_0096_V_航点199.JPG",
+    "path": "巡检图片/DJI_20260116112419_0096_V_航点199.JPG",
+    "waypoint": 199,
+    "timestamp": "20260116112419",
+    "sequence": "0096"
+  },
+  {
+    "filename": "DJI_20260116112427_0097_V_航点200.JPG",
+    "path": "巡检图片/DJI_20260116112427_0097_V_航点200.JPG",
+    "waypoint": 200,
+    "timestamp": "20260116112427",
+    "sequence": "0097"
+  },
+  {
+    "filename": "DJI_20260116112435_0098_V_航点201.JPG",
+    "path": "巡检图片/DJI_20260116112435_0098_V_航点201.JPG",
+    "waypoint": 201,
+    "timestamp": "20260116112435",
+    "sequence": "0098"
+  },
+  {
+    "filename": "DJI_20260116112447_0099_V_航点202.JPG",
+    "path": "巡检图片/DJI_20260116112447_0099_V_航点202.JPG",
+    "waypoint": 202,
+    "timestamp": "20260116112447",
+    "sequence": "0099"
+  },
+  {
+    "filename": "DJI_20260116112452_0100_V_航点203.JPG",
+    "path": "巡检图片/DJI_20260116112452_0100_V_航点203.JPG",
+    "waypoint": 203,
+    "timestamp": "20260116112452",
+    "sequence": "0100"
+  },
+  {
+    "filename": "DJI_20260116112503_0101_V_航点204.JPG",
+    "path": "巡检图片/DJI_20260116112503_0101_V_航点204.JPG",
+    "waypoint": 204,
+    "timestamp": "20260116112503",
+    "sequence": "0101"
+  },
+  {
+    "filename": "DJI_20260116112513_0102_V_航点205.JPG",
+    "path": "巡检图片/DJI_20260116112513_0102_V_航点205.JPG",
+    "waypoint": 205,
+    "timestamp": "20260116112513",
+    "sequence": "0102"
+  },
+  {
+    "filename": "DJI_20260116112523_0103_V_航点206.JPG",
+    "path": "巡检图片/DJI_20260116112523_0103_V_航点206.JPG",
+    "waypoint": 206,
+    "timestamp": "20260116112523",
+    "sequence": "0103"
+  },
+  {
+    "filename": "DJI_20260116112530_0104_V_航点207.JPG",
+    "path": "巡检图片/DJI_20260116112530_0104_V_航点207.JPG",
+    "waypoint": 207,
+    "timestamp": "20260116112530",
+    "sequence": "0104"
+  },
+  {
+    "filename": "DJI_20260116112537_0105_V_航点208.JPG",
+    "path": "巡检图片/DJI_20260116112537_0105_V_航点208.JPG",
+    "waypoint": 208,
+    "timestamp": "20260116112537",
+    "sequence": "0105"
+  },
+  {
+    "filename": "DJI_20260116112545_0106_V_航点209.JPG",
+    "path": "巡检图片/DJI_20260116112545_0106_V_航点209.JPG",
+    "waypoint": 209,
+    "timestamp": "20260116112545",
+    "sequence": "0106"
+  },
+  {
+    "filename": "DJI_20260116112553_0107_V_航点210.JPG",
+    "path": "巡检图片/DJI_20260116112553_0107_V_航点210.JPG",
+    "waypoint": 210,
+    "timestamp": "20260116112553",
+    "sequence": "0107"
+  },
+  {
+    "filename": "DJI_20260116112601_0108_V_航点211.JPG",
+    "path": "巡检图片/DJI_20260116112601_0108_V_航点211.JPG",
+    "waypoint": 211,
+    "timestamp": "20260116112601",
+    "sequence": "0108"
+  },
+  {
+    "filename": "DJI_20260116112703_0109_V_航点213.JPG",
+    "path": "巡检图片/DJI_20260116112703_0109_V_航点213.JPG",
+    "waypoint": 213,
+    "timestamp": "20260116112703",
+    "sequence": "0109"
+  },
+  {
+    "filename": "DJI_20260116112716_0110_V_航点214.JPG",
+    "path": "巡检图片/DJI_20260116112716_0110_V_航点214.JPG",
+    "waypoint": 214,
+    "timestamp": "20260116112716",
+    "sequence": "0110"
+  },
+  {
+    "filename": "DJI_20260116113454_0001_V_航点215.JPG",
+    "path": "巡检图片/DJI_20260116113454_0001_V_航点215.JPG",
+    "waypoint": 215,
+    "timestamp": "20260116113454",
+    "sequence": "0001"
+  },
+  {
+    "filename": "DJI_20260116113502_0002_V_航点216.JPG",
+    "path": "巡检图片/DJI_20260116113502_0002_V_航点216.JPG",
+    "waypoint": 216,
+    "timestamp": "20260116113502",
+    "sequence": "0002"
+  },
+  {
+    "filename": "DJI_20260116113512_0003_V_航点217.JPG",
+    "path": "巡检图片/DJI_20260116113512_0003_V_航点217.JPG",
+    "waypoint": 217,
+    "timestamp": "20260116113512",
+    "sequence": "0003"
+  },
+  {
+    "filename": "DJI_20260116113520_0004_V_航点218.JPG",
+    "path": "巡检图片/DJI_20260116113520_0004_V_航点218.JPG",
+    "waypoint": 218,
+    "timestamp": "20260116113520",
+    "sequence": "0004"
+  },
+  {
+    "filename": "DJI_20260116113528_0005_V_航点219.JPG",
+    "path": "巡检图片/DJI_20260116113528_0005_V_航点219.JPG",
+    "waypoint": 219,
+    "timestamp": "20260116113528",
+    "sequence": "0005"
+  },
+  {
+    "filename": "DJI_20260116113539_0006_V_航点220.JPG",
+    "path": "巡检图片/DJI_20260116113539_0006_V_航点220.JPG",
+    "waypoint": 220,
+    "timestamp": "20260116113539",
+    "sequence": "0006"
+  },
+  {
+    "filename": "DJI_20260116113550_0007_V_航点221.JPG",
+    "path": "巡检图片/DJI_20260116113550_0007_V_航点221.JPG",
+    "waypoint": 221,
+    "timestamp": "20260116113550",
+    "sequence": "0007"
+  },
+  {
+    "filename": "DJI_20260116113559_0008_V_航点222.JPG",
+    "path": "巡检图片/DJI_20260116113559_0008_V_航点222.JPG",
+    "waypoint": 222,
+    "timestamp": "20260116113559",
+    "sequence": "0008"
+  },
+  {
+    "filename": "DJI_20260116113605_0009_V_航点223.JPG",
+    "path": "巡检图片/DJI_20260116113605_0009_V_航点223.JPG",
+    "waypoint": 223,
+    "timestamp": "20260116113605",
+    "sequence": "0009"
+  },
+  {
+    "filename": "DJI_20260116113613_0010_V_航点224.JPG",
+    "path": "巡检图片/DJI_20260116113613_0010_V_航点224.JPG",
+    "waypoint": 224,
+    "timestamp": "20260116113613",
+    "sequence": "0010"
+  },
+  {
+    "filename": "DJI_20260116113621_0011_V_航点225.JPG",
+    "path": "巡检图片/DJI_20260116113621_0011_V_航点225.JPG",
+    "waypoint": 225,
+    "timestamp": "20260116113621",
+    "sequence": "0011"
+  },
+  {
+    "filename": "DJI_20260116113630_0012_V_航点226.JPG",
+    "path": "巡检图片/DJI_20260116113630_0012_V_航点226.JPG",
+    "waypoint": 226,
+    "timestamp": "20260116113630",
+    "sequence": "0012"
+  },
+  {
+    "filename": "DJI_20260116113640_0013_V_航点227.JPG",
+    "path": "巡检图片/DJI_20260116113640_0013_V_航点227.JPG",
+    "waypoint": 227,
+    "timestamp": "20260116113640",
+    "sequence": "0013"
+  },
+  {
+    "filename": "DJI_20260116113647_0014_V_航点228.JPG",
+    "path": "巡检图片/DJI_20260116113647_0014_V_航点228.JPG",
+    "waypoint": 228,
+    "timestamp": "20260116113647",
+    "sequence": "0014"
+  },
+  {
+    "filename": "DJI_20260116113655_0015_V_航点229.JPG",
+    "path": "巡检图片/DJI_20260116113655_0015_V_航点229.JPG",
+    "waypoint": 229,
+    "timestamp": "20260116113655",
+    "sequence": "0015"
+  },
+  {
+    "filename": "DJI_20260116113705_0016_V_航点230.JPG",
+    "path": "巡检图片/DJI_20260116113705_0016_V_航点230.JPG",
+    "waypoint": 230,
+    "timestamp": "20260116113705",
+    "sequence": "0016"
+  },
+  {
+    "filename": "DJI_20260116113712_0017_V_航点231.JPG",
+    "path": "巡检图片/DJI_20260116113712_0017_V_航点231.JPG",
+    "waypoint": 231,
+    "timestamp": "20260116113712",
+    "sequence": "0017"
+  },
+  {
+    "filename": "DJI_20260116113722_0018_V_航点232.JPG",
+    "path": "巡检图片/DJI_20260116113722_0018_V_航点232.JPG",
+    "waypoint": 232,
+    "timestamp": "20260116113722",
+    "sequence": "0018"
+  },
+  {
+    "filename": "DJI_20260116113729_0019_V_航点233.JPG",
+    "path": "巡检图片/DJI_20260116113729_0019_V_航点233.JPG",
+    "waypoint": 233,
+    "timestamp": "20260116113729",
+    "sequence": "0019"
+  },
+  {
+    "filename": "DJI_20260116113738_0020_V_航点234.JPG",
+    "path": "巡检图片/DJI_20260116113738_0020_V_航点234.JPG",
+    "waypoint": 234,
+    "timestamp": "20260116113738",
+    "sequence": "0020"
+  },
+  {
+    "filename": "DJI_20260116113749_0021_V_航点235.JPG",
+    "path": "巡检图片/DJI_20260116113749_0021_V_航点235.JPG",
+    "waypoint": 235,
+    "timestamp": "20260116113749",
+    "sequence": "0021"
+  },
+  {
+    "filename": "DJI_20260116113759_0022_V_航点236.JPG",
+    "path": "巡检图片/DJI_20260116113759_0022_V_航点236.JPG",
+    "waypoint": 236,
+    "timestamp": "20260116113759",
+    "sequence": "0022"
+  },
+  {
+    "filename": "DJI_20260116113810_0023_V_航点237.JPG",
+    "path": "巡检图片/DJI_20260116113810_0023_V_航点237.JPG",
+    "waypoint": 237,
+    "timestamp": "20260116113810",
+    "sequence": "0023"
+  },
+  {
+    "filename": "DJI_20260116113818_0024_V_航点238.JPG",
+    "path": "巡检图片/DJI_20260116113818_0024_V_航点238.JPG",
+    "waypoint": 238,
+    "timestamp": "20260116113818",
+    "sequence": "0024"
+  },
+  {
+    "filename": "DJI_20260116113825_0025_V_航点239.JPG",
+    "path": "巡检图片/DJI_20260116113825_0025_V_航点239.JPG",
+    "waypoint": 239,
+    "timestamp": "20260116113825",
+    "sequence": "0025"
+  },
+  {
+    "filename": "DJI_20260116113834_0026_V_航点240.JPG",
+    "path": "巡检图片/DJI_20260116113834_0026_V_航点240.JPG",
+    "waypoint": 240,
+    "timestamp": "20260116113834",
+    "sequence": "0026"
+  },
+  {
+    "filename": "DJI_20260116113842_0027_V_航点241.JPG",
+    "path": "巡检图片/DJI_20260116113842_0027_V_航点241.JPG",
+    "waypoint": 241,
+    "timestamp": "20260116113842",
+    "sequence": "0027"
+  },
+  {
+    "filename": "DJI_20260116113850_0028_V_航点242.JPG",
+    "path": "巡检图片/DJI_20260116113850_0028_V_航点242.JPG",
+    "waypoint": 242,
+    "timestamp": "20260116113850",
+    "sequence": "0028"
+  },
+  {
+    "filename": "DJI_20260116113901_0029_V_航点243.JPG",
+    "path": "巡检图片/DJI_20260116113901_0029_V_航点243.JPG",
+    "waypoint": 243,
+    "timestamp": "20260116113901",
+    "sequence": "0029"
+  },
+  {
+    "filename": "DJI_20260116113908_0030_V_航点244.JPG",
+    "path": "巡检图片/DJI_20260116113908_0030_V_航点244.JPG",
+    "waypoint": 244,
+    "timestamp": "20260116113908",
+    "sequence": "0030"
+  },
+  {
+    "filename": "DJI_20260116113918_0031_V_航点245.JPG",
+    "path": "巡检图片/DJI_20260116113918_0031_V_航点245.JPG",
+    "waypoint": 245,
+    "timestamp": "20260116113918",
+    "sequence": "0031"
+  },
+  {
+    "filename": "DJI_20260116113926_0032_V_航点246.JPG",
+    "path": "巡检图片/DJI_20260116113926_0032_V_航点246.JPG",
+    "waypoint": 246,
+    "timestamp": "20260116113926",
+    "sequence": "0032"
+  },
+  {
+    "filename": "DJI_20260116113938_0033_V_航点247.JPG",
+    "path": "巡检图片/DJI_20260116113938_0033_V_航点247.JPG",
+    "waypoint": 247,
+    "timestamp": "20260116113938",
+    "sequence": "0033"
+  },
+  {
+    "filename": "DJI_20260116113949_0034_V_航点248.JPG",
+    "path": "巡检图片/DJI_20260116113949_0034_V_航点248.JPG",
+    "waypoint": 248,
+    "timestamp": "20260116113949",
+    "sequence": "0034"
+  },
+  {
+    "filename": "DJI_20260116114000_0035_V_航点249.JPG",
+    "path": "巡检图片/DJI_20260116114000_0035_V_航点249.JPG",
+    "waypoint": 249,
+    "timestamp": "20260116114000",
+    "sequence": "0035"
+  },
+  {
+    "filename": "DJI_20260116114008_0036_V_航点250.JPG",
+    "path": "巡检图片/DJI_20260116114008_0036_V_航点250.JPG",
+    "waypoint": 250,
+    "timestamp": "20260116114008",
+    "sequence": "0036"
+  },
+  {
+    "filename": "DJI_20260116114016_0037_V_航点251.JPG",
+    "path": "巡检图片/DJI_20260116114016_0037_V_航点251.JPG",
+    "waypoint": 251,
+    "timestamp": "20260116114016",
+    "sequence": "0037"
+  },
+  {
+    "filename": "DJI_20260116114023_0038_V_航点252.JPG",
+    "path": "巡检图片/DJI_20260116114023_0038_V_航点252.JPG",
+    "waypoint": 252,
+    "timestamp": "20260116114023",
+    "sequence": "0038"
+  },
+  {
+    "filename": "DJI_20260116114034_0039_V_航点253.JPG",
+    "path": "巡检图片/DJI_20260116114034_0039_V_航点253.JPG",
+    "waypoint": 253,
+    "timestamp": "20260116114034",
+    "sequence": "0039"
+  },
+  {
+    "filename": "DJI_20260116114041_0040_V_航点254.JPG",
+    "path": "巡检图片/DJI_20260116114041_0040_V_航点254.JPG",
+    "waypoint": 254,
+    "timestamp": "20260116114041",
+    "sequence": "0040"
+  },
+  {
+    "filename": "DJI_20260116114050_0041_V_航点255.JPG",
+    "path": "巡检图片/DJI_20260116114050_0041_V_航点255.JPG",
+    "waypoint": 255,
+    "timestamp": "20260116114050",
+    "sequence": "0041"
+  },
+  {
+    "filename": "DJI_20260116114059_0042_V_航点256.JPG",
+    "path": "巡检图片/DJI_20260116114059_0042_V_航点256.JPG",
+    "waypoint": 256,
+    "timestamp": "20260116114059",
+    "sequence": "0042"
+  },
+  {
+    "filename": "DJI_20260116114107_0043_V_航点257.JPG",
+    "path": "巡检图片/DJI_20260116114107_0043_V_航点257.JPG",
+    "waypoint": 257,
+    "timestamp": "20260116114107",
+    "sequence": "0043"
+  },
+  {
+    "filename": "DJI_20260116114114_0044_V_航点258.JPG",
+    "path": "巡检图片/DJI_20260116114114_0044_V_航点258.JPG",
+    "waypoint": 258,
+    "timestamp": "20260116114114",
+    "sequence": "0044"
+  },
+  {
+    "filename": "DJI_20260116114125_0045_V_航点259.JPG",
+    "path": "巡检图片/DJI_20260116114125_0045_V_航点259.JPG",
+    "waypoint": 259,
+    "timestamp": "20260116114125",
+    "sequence": "0045"
+  },
+  {
+    "filename": "DJI_20260116114133_0046_V_航点260.JPG",
+    "path": "巡检图片/DJI_20260116114133_0046_V_航点260.JPG",
+    "waypoint": 260,
+    "timestamp": "20260116114133",
+    "sequence": "0046"
+  },
+  {
+    "filename": "DJI_20260116114141_0047_V_航点261.JPG",
+    "path": "巡检图片/DJI_20260116114141_0047_V_航点261.JPG",
+    "waypoint": 261,
+    "timestamp": "20260116114141",
+    "sequence": "0047"
+  },
+  {
+    "filename": "DJI_20260116114149_0048_V_航点262.JPG",
+    "path": "巡检图片/DJI_20260116114149_0048_V_航点262.JPG",
+    "waypoint": 262,
+    "timestamp": "20260116114149",
+    "sequence": "0048"
+  },
+  {
+    "filename": "DJI_20260116114158_0049_V_航点263.JPG",
+    "path": "巡检图片/DJI_20260116114158_0049_V_航点263.JPG",
+    "waypoint": 263,
+    "timestamp": "20260116114158",
+    "sequence": "0049"
+  },
+  {
+    "filename": "DJI_20260116114206_0050_V_航点264.JPG",
+    "path": "巡检图片/DJI_20260116114206_0050_V_航点264.JPG",
+    "waypoint": 264,
+    "timestamp": "20260116114206",
+    "sequence": "0050"
+  },
+  {
+    "filename": "DJI_20260116114214_0051_V_航点265.JPG",
+    "path": "巡检图片/DJI_20260116114214_0051_V_航点265.JPG",
+    "waypoint": 265,
+    "timestamp": "20260116114214",
+    "sequence": "0051"
+  },
+  {
+    "filename": "DJI_20260116114222_0052_V_航点266.JPG",
+    "path": "巡检图片/DJI_20260116114222_0052_V_航点266.JPG",
+    "waypoint": 266,
+    "timestamp": "20260116114222",
+    "sequence": "0052"
+  },
+  {
+    "filename": "DJI_20260116114230_0053_V_航点267.JPG",
+    "path": "巡检图片/DJI_20260116114230_0053_V_航点267.JPG",
+    "waypoint": 267,
+    "timestamp": "20260116114230",
+    "sequence": "0053"
+  },
+  {
+    "filename": "DJI_20260116114238_0054_V_航点268.JPG",
+    "path": "巡检图片/DJI_20260116114238_0054_V_航点268.JPG",
+    "waypoint": 268,
+    "timestamp": "20260116114238",
+    "sequence": "0054"
+  },
+  {
+    "filename": "DJI_20260116114245_0055_V_航点269.JPG",
+    "path": "巡检图片/DJI_20260116114245_0055_V_航点269.JPG",
+    "waypoint": 269,
+    "timestamp": "20260116114245",
+    "sequence": "0055"
+  },
+  {
+    "filename": "DJI_20260116114255_0056_V_航点270.JPG",
+    "path": "巡检图片/DJI_20260116114255_0056_V_航点270.JPG",
+    "waypoint": 270,
+    "timestamp": "20260116114255",
+    "sequence": "0056"
+  },
+  {
+    "filename": "DJI_20260116114303_0057_V_航点271.JPG",
+    "path": "巡检图片/DJI_20260116114303_0057_V_航点271.JPG",
+    "waypoint": 271,
+    "timestamp": "20260116114303",
+    "sequence": "0057"
+  },
+  {
+    "filename": "DJI_20260116114311_0058_V_航点272.JPG",
+    "path": "巡检图片/DJI_20260116114311_0058_V_航点272.JPG",
+    "waypoint": 272,
+    "timestamp": "20260116114311",
+    "sequence": "0058"
+  },
+  {
+    "filename": "DJI_20260116114319_0059_V_航点273.JPG",
+    "path": "巡检图片/DJI_20260116114319_0059_V_航点273.JPG",
+    "waypoint": 273,
+    "timestamp": "20260116114319",
+    "sequence": "0059"
+  },
+  {
+    "filename": "DJI_20260116114326_0060_V_航点274.JPG",
+    "path": "巡检图片/DJI_20260116114326_0060_V_航点274.JPG",
+    "waypoint": 274,
+    "timestamp": "20260116114326",
+    "sequence": "0060"
+  },
+  {
+    "filename": "DJI_20260116114334_0061_V_航点275.JPG",
+    "path": "巡检图片/DJI_20260116114334_0061_V_航点275.JPG",
+    "waypoint": 275,
+    "timestamp": "20260116114334",
+    "sequence": "0061"
+  },
+  {
+    "filename": "DJI_20260116114342_0062_V_航点276.JPG",
+    "path": "巡检图片/DJI_20260116114342_0062_V_航点276.JPG",
+    "waypoint": 276,
+    "timestamp": "20260116114342",
+    "sequence": "0062"
+  },
+  {
+    "filename": "DJI_20260116114350_0063_V_航点277.JPG",
+    "path": "巡检图片/DJI_20260116114350_0063_V_航点277.JPG",
+    "waypoint": 277,
+    "timestamp": "20260116114350",
+    "sequence": "0063"
+  },
+  {
+    "filename": "DJI_20260116114357_0064_V_航点278.JPG",
+    "path": "巡检图片/DJI_20260116114357_0064_V_航点278.JPG",
+    "waypoint": 278,
+    "timestamp": "20260116114357",
+    "sequence": "0064"
+  },
+  {
+    "filename": "DJI_20260116114405_0065_V_航点279.JPG",
+    "path": "巡检图片/DJI_20260116114405_0065_V_航点279.JPG",
+    "waypoint": 279,
+    "timestamp": "20260116114405",
+    "sequence": "0065"
+  },
+  {
+    "filename": "DJI_20260116114416_0066_V_航点280.JPG",
+    "path": "巡检图片/DJI_20260116114416_0066_V_航点280.JPG",
+    "waypoint": 280,
+    "timestamp": "20260116114416",
+    "sequence": "0066"
+  },
+  {
+    "filename": "DJI_20260116114423_0067_V_航点281.JPG",
+    "path": "巡检图片/DJI_20260116114423_0067_V_航点281.JPG",
+    "waypoint": 281,
+    "timestamp": "20260116114423",
+    "sequence": "0067"
+  },
+  {
+    "filename": "DJI_20260116114435_0068_V_航点282.JPG",
+    "path": "巡检图片/DJI_20260116114435_0068_V_航点282.JPG",
+    "waypoint": 282,
+    "timestamp": "20260116114435",
+    "sequence": "0068"
+  },
+  {
+    "filename": "DJI_20260116114445_0069_V_航点283.JPG",
+    "path": "巡检图片/DJI_20260116114445_0069_V_航点283.JPG",
+    "waypoint": 283,
+    "timestamp": "20260116114445",
+    "sequence": "0069"
+  },
+  {
+    "filename": "DJI_20260116114455_0070_V_航点284.JPG",
+    "path": "巡检图片/DJI_20260116114455_0070_V_航点284.JPG",
+    "waypoint": 284,
+    "timestamp": "20260116114455",
+    "sequence": "0070"
+  },
+  {
+    "filename": "DJI_20260116114504_0071_V_航点285.JPG",
+    "path": "巡检图片/DJI_20260116114504_0071_V_航点285.JPG",
+    "waypoint": 285,
+    "timestamp": "20260116114504",
+    "sequence": "0071"
+  },
+  {
+    "filename": "DJI_20260116114512_0072_V_航点286.JPG",
+    "path": "巡检图片/DJI_20260116114512_0072_V_航点286.JPG",
+    "waypoint": 286,
+    "timestamp": "20260116114512",
+    "sequence": "0072"
+  },
+  {
+    "filename": "DJI_20260116114519_0073_V_航点287.JPG",
+    "path": "巡检图片/DJI_20260116114519_0073_V_航点287.JPG",
+    "waypoint": 287,
+    "timestamp": "20260116114519",
+    "sequence": "0073"
+  },
+  {
+    "filename": "DJI_20260116114526_0074_V_航点288.JPG",
+    "path": "巡检图片/DJI_20260116114526_0074_V_航点288.JPG",
+    "waypoint": 288,
+    "timestamp": "20260116114526",
+    "sequence": "0074"
+  },
+  {
+    "filename": "DJI_20260116114536_0075_V_航点289.JPG",
+    "path": "巡检图片/DJI_20260116114536_0075_V_航点289.JPG",
+    "waypoint": 289,
+    "timestamp": "20260116114536",
+    "sequence": "0075"
+  },
+  {
+    "filename": "DJI_20260116114545_0076_V_航点290.JPG",
+    "path": "巡检图片/DJI_20260116114545_0076_V_航点290.JPG",
+    "waypoint": 290,
+    "timestamp": "20260116114545",
+    "sequence": "0076"
+  },
+  {
+    "filename": "DJI_20260116114553_0077_V_航点291.JPG",
+    "path": "巡检图片/DJI_20260116114553_0077_V_航点291.JPG",
+    "waypoint": 291,
+    "timestamp": "20260116114553",
+    "sequence": "0077"
+  },
+  {
+    "filename": "DJI_20260116114602_0078_V_航点292.JPG",
+    "path": "巡检图片/DJI_20260116114602_0078_V_航点292.JPG",
+    "waypoint": 292,
+    "timestamp": "20260116114602",
+    "sequence": "0078"
+  },
+  {
+    "filename": "DJI_20260116114613_0079_V_航点293.JPG",
+    "path": "巡检图片/DJI_20260116114613_0079_V_航点293.JPG",
+    "waypoint": 293,
+    "timestamp": "20260116114613",
+    "sequence": "0079"
+  },
+  {
+    "filename": "DJI_20260116114623_0080_V_航点294.JPG",
+    "path": "巡检图片/DJI_20260116114623_0080_V_航点294.JPG",
+    "waypoint": 294,
+    "timestamp": "20260116114623",
+    "sequence": "0080"
+  },
+  {
+    "filename": "DJI_20260116114631_0081_V_航点295.JPG",
+    "path": "巡检图片/DJI_20260116114631_0081_V_航点295.JPG",
+    "waypoint": 295,
+    "timestamp": "20260116114631",
+    "sequence": "0081"
+  },
+  {
+    "filename": "DJI_20260116114640_0082_V_航点296.JPG",
+    "path": "巡检图片/DJI_20260116114640_0082_V_航点296.JPG",
+    "waypoint": 296,
+    "timestamp": "20260116114640",
+    "sequence": "0082"
+  },
+  {
+    "filename": "DJI_20260116114650_0083_V_航点297.JPG",
+    "path": "巡检图片/DJI_20260116114650_0083_V_航点297.JPG",
+    "waypoint": 297,
+    "timestamp": "20260116114650",
+    "sequence": "0083"
+  },
+  {
+    "filename": "DJI_20260116114659_0084_V_航点298.JPG",
+    "path": "巡检图片/DJI_20260116114659_0084_V_航点298.JPG",
+    "waypoint": 298,
+    "timestamp": "20260116114659",
+    "sequence": "0084"
+  },
+  {
+    "filename": "DJI_20260116114707_0085_V_航点299.JPG",
+    "path": "巡检图片/DJI_20260116114707_0085_V_航点299.JPG",
+    "waypoint": 299,
+    "timestamp": "20260116114707",
+    "sequence": "0085"
+  },
+  {
+    "filename": "DJI_20260116114715_0086_V_航点300.JPG",
+    "path": "巡检图片/DJI_20260116114715_0086_V_航点300.JPG",
+    "waypoint": 300,
+    "timestamp": "20260116114715",
+    "sequence": "0086"
+  },
+  {
+    "filename": "DJI_20260116114723_0087_V_航点301.JPG",
+    "path": "巡检图片/DJI_20260116114723_0087_V_航点301.JPG",
+    "waypoint": 301,
+    "timestamp": "20260116114723",
+    "sequence": "0087"
+  },
+  {
+    "filename": "DJI_20260116114729_0088_V_航点302.JPG",
+    "path": "巡检图片/DJI_20260116114729_0088_V_航点302.JPG",
+    "waypoint": 302,
+    "timestamp": "20260116114729",
+    "sequence": "0088"
+  },
+  {
+    "filename": "DJI_20260116114737_0089_V_航点303.JPG",
+    "path": "巡检图片/DJI_20260116114737_0089_V_航点303.JPG",
+    "waypoint": 303,
+    "timestamp": "20260116114737",
+    "sequence": "0089"
+  },
+  {
+    "filename": "DJI_20260116114745_0090_V_航点304.JPG",
+    "path": "巡检图片/DJI_20260116114745_0090_V_航点304.JPG",
+    "waypoint": 304,
+    "timestamp": "20260116114745",
+    "sequence": "0090"
+  },
+  {
+    "filename": "DJI_20260116114754_0091_V_航点305.JPG",
+    "path": "巡检图片/DJI_20260116114754_0091_V_航点305.JPG",
+    "waypoint": 305,
+    "timestamp": "20260116114754",
+    "sequence": "0091"
+  },
+  {
+    "filename": "DJI_20260116114804_0092_V_航点306.JPG",
+    "path": "巡检图片/DJI_20260116114804_0092_V_航点306.JPG",
+    "waypoint": 306,
+    "timestamp": "20260116114804",
+    "sequence": "0092"
+  },
+  {
+    "filename": "DJI_20260116114811_0093_V_航点307.JPG",
+    "path": "巡检图片/DJI_20260116114811_0093_V_航点307.JPG",
+    "waypoint": 307,
+    "timestamp": "20260116114811",
+    "sequence": "0093"
+  },
+  {
+    "filename": "DJI_20260116114818_0094_V_航点308.JPG",
+    "path": "巡检图片/DJI_20260116114818_0094_V_航点308.JPG",
+    "waypoint": 308,
+    "timestamp": "20260116114818",
+    "sequence": "0094"
+  },
+  {
+    "filename": "DJI_20260116114826_0095_V_航点309.JPG",
+    "path": "巡检图片/DJI_20260116114826_0095_V_航点309.JPG",
+    "waypoint": 309,
+    "timestamp": "20260116114826",
+    "sequence": "0095"
+  },
+  {
+    "filename": "DJI_20260116114836_0096_V_航点310.JPG",
+    "path": "巡检图片/DJI_20260116114836_0096_V_航点310.JPG",
+    "waypoint": 310,
+    "timestamp": "20260116114836",
+    "sequence": "0096"
+  },
+  {
+    "filename": "DJI_20260116114846_0097_V_航点311.JPG",
+    "path": "巡检图片/DJI_20260116114846_0097_V_航点311.JPG",
+    "waypoint": 311,
+    "timestamp": "20260116114846",
+    "sequence": "0097"
+  },
+  {
+    "filename": "DJI_20260116114854_0098_V_航点312.JPG",
+    "path": "巡检图片/DJI_20260116114854_0098_V_航点312.JPG",
+    "waypoint": 312,
+    "timestamp": "20260116114854",
+    "sequence": "0098"
+  },
+  {
+    "filename": "DJI_20260116114902_0099_V_航点313.JPG",
+    "path": "巡检图片/DJI_20260116114902_0099_V_航点313.JPG",
+    "waypoint": 313,
+    "timestamp": "20260116114902",
+    "sequence": "0099"
+  },
+  {
+    "filename": "DJI_20260116114910_0100_V_航点314.JPG",
+    "path": "巡检图片/DJI_20260116114910_0100_V_航点314.JPG",
+    "waypoint": 314,
+    "timestamp": "20260116114910",
+    "sequence": "0100"
+  },
+  {
+    "filename": "DJI_20260116114918_0101_V_航点315.JPG",
+    "path": "巡检图片/DJI_20260116114918_0101_V_航点315.JPG",
+    "waypoint": 315,
+    "timestamp": "20260116114918",
+    "sequence": "0101"
+  },
+  {
+    "filename": "DJI_20260116114927_0102_V_航点316.JPG",
+    "path": "巡检图片/DJI_20260116114927_0102_V_航点316.JPG",
+    "waypoint": 316,
+    "timestamp": "20260116114927",
+    "sequence": "0102"
+  },
+  {
+    "filename": "DJI_20260116114934_0103_V_航点317.JPG",
+    "path": "巡检图片/DJI_20260116114934_0103_V_航点317.JPG",
+    "waypoint": 317,
+    "timestamp": "20260116114934",
+    "sequence": "0103"
+  },
+  {
+    "filename": "DJI_20260116114944_0104_V_航点318.JPG",
+    "path": "巡检图片/DJI_20260116114944_0104_V_航点318.JPG",
+    "waypoint": 318,
+    "timestamp": "20260116114944",
+    "sequence": "0104"
+  },
+  {
+    "filename": "DJI_20260116114956_0105_V_航点319.JPG",
+    "path": "巡检图片/DJI_20260116114956_0105_V_航点319.JPG",
+    "waypoint": 319,
+    "timestamp": "20260116114956",
+    "sequence": "0105"
+  },
+  {
+    "filename": "DJI_20260116115006_0106_V_航点320.JPG",
+    "path": "巡检图片/DJI_20260116115006_0106_V_航点320.JPG",
+    "waypoint": 320,
+    "timestamp": "20260116115006",
+    "sequence": "0106"
+  },
+  {
+    "filename": "DJI_20260116115014_0107_V_航点321.JPG",
+    "path": "巡检图片/DJI_20260116115014_0107_V_航点321.JPG",
+    "waypoint": 321,
+    "timestamp": "20260116115014",
+    "sequence": "0107"
+  },
+  {
+    "filename": "DJI_20260116115022_0108_V_航点322.JPG",
+    "path": "巡检图片/DJI_20260116115022_0108_V_航点322.JPG",
+    "waypoint": 322,
+    "timestamp": "20260116115022",
+    "sequence": "0108"
+  },
+  {
+    "filename": "DJI_20260116115032_0109_V_航点323.JPG",
+    "path": "巡检图片/DJI_20260116115032_0109_V_航点323.JPG",
+    "waypoint": 323,
+    "timestamp": "20260116115032",
+    "sequence": "0109"
+  },
+  {
+    "filename": "DJI_20260116115042_0110_V_航点324.JPG",
+    "path": "巡检图片/DJI_20260116115042_0110_V_航点324.JPG",
+    "waypoint": 324,
+    "timestamp": "20260116115042",
+    "sequence": "0110"
+  },
+  {
+    "filename": "DJI_20260116115051_0111_V_航点325.JPG",
+    "path": "巡检图片/DJI_20260116115051_0111_V_航点325.JPG",
+    "waypoint": 325,
+    "timestamp": "20260116115051",
+    "sequence": "0111"
+  },
+  {
+    "filename": "DJI_20260116115058_0112_V_航点326.JPG",
+    "path": "巡检图片/DJI_20260116115058_0112_V_航点326.JPG",
+    "waypoint": 326,
+    "timestamp": "20260116115058",
+    "sequence": "0112"
+  },
+  {
+    "filename": "DJI_20260116115106_0113_V_航点327.JPG",
+    "path": "巡检图片/DJI_20260116115106_0113_V_航点327.JPG",
+    "waypoint": 327,
+    "timestamp": "20260116115106",
+    "sequence": "0113"
+  },
+  {
+    "filename": "DJI_20260116115115_0114_V_航点328.JPG",
+    "path": "巡检图片/DJI_20260116115115_0114_V_航点328.JPG",
+    "waypoint": 328,
+    "timestamp": "20260116115115",
+    "sequence": "0114"
+  },
+  {
+    "filename": "DJI_20260116115122_0115_V_航点329.JPG",
+    "path": "巡检图片/DJI_20260116115122_0115_V_航点329.JPG",
+    "waypoint": 329,
+    "timestamp": "20260116115122",
+    "sequence": "0115"
+  },
+  {
+    "filename": "DJI_20260116115130_0116_V_航点330.JPG",
+    "path": "巡检图片/DJI_20260116115130_0116_V_航点330.JPG",
+    "waypoint": 330,
+    "timestamp": "20260116115130",
+    "sequence": "0116"
+  },
+  {
+    "filename": "DJI_20260116115138_0117_V_航点331.JPG",
+    "path": "巡检图片/DJI_20260116115138_0117_V_航点331.JPG",
+    "waypoint": 331,
+    "timestamp": "20260116115138",
+    "sequence": "0117"
+  },
+  {
+    "filename": "DJI_20260116115148_0118_V_航点332.JPG",
+    "path": "巡检图片/DJI_20260116115148_0118_V_航点332.JPG",
+    "waypoint": 332,
+    "timestamp": "20260116115148",
+    "sequence": "0118"
+  },
+  {
+    "filename": "DJI_20260116115156_0119_V_航点333.JPG",
+    "path": "巡检图片/DJI_20260116115156_0119_V_航点333.JPG",
+    "waypoint": 333,
+    "timestamp": "20260116115156",
+    "sequence": "0119"
+  },
+  {
+    "filename": "DJI_20260116115204_0120_V_航点334.JPG",
+    "path": "巡检图片/DJI_20260116115204_0120_V_航点334.JPG",
+    "waypoint": 334,
+    "timestamp": "20260116115204",
+    "sequence": "0120"
+  },
+  {
+    "filename": "DJI_20260116115213_0121_V_航点335.JPG",
+    "path": "巡检图片/DJI_20260116115213_0121_V_航点335.JPG",
+    "waypoint": 335,
+    "timestamp": "20260116115213",
+    "sequence": "0121"
+  },
+  {
+    "filename": "DJI_20260116115224_0122_V_航点336.JPG",
+    "path": "巡检图片/DJI_20260116115224_0122_V_航点336.JPG",
+    "waypoint": 336,
+    "timestamp": "20260116115224",
+    "sequence": "0122"
+  },
+  {
+    "filename": "DJI_20260116115234_0123_V_航点337.JPG",
+    "path": "巡检图片/DJI_20260116115234_0123_V_航点337.JPG",
+    "waypoint": 337,
+    "timestamp": "20260116115234",
+    "sequence": "0123"
+  },
+  {
+    "filename": "DJI_20260116115243_0124_V_航点338.JPG",
+    "path": "巡检图片/DJI_20260116115243_0124_V_航点338.JPG",
+    "waypoint": 338,
+    "timestamp": "20260116115243",
+    "sequence": "0124"
+  },
+  {
+    "filename": "DJI_20260116115250_0125_V_航点339.JPG",
+    "path": "巡检图片/DJI_20260116115250_0125_V_航点339.JPG",
+    "waypoint": 339,
+    "timestamp": "20260116115250",
+    "sequence": "0125"
+  },
+  {
+    "filename": "DJI_20260116115302_0126_V_航点340.JPG",
+    "path": "巡检图片/DJI_20260116115302_0126_V_航点340.JPG",
+    "waypoint": 340,
+    "timestamp": "20260116115302",
+    "sequence": "0126"
+  },
+  {
+    "filename": "DJI_20260116115308_0127_V_航点341.JPG",
+    "path": "巡检图片/DJI_20260116115308_0127_V_航点341.JPG",
+    "waypoint": 341,
+    "timestamp": "20260116115308",
+    "sequence": "0127"
+  },
+  {
+    "filename": "DJI_20260116115317_0128_V_航点342.JPG",
+    "path": "巡检图片/DJI_20260116115317_0128_V_航点342.JPG",
+    "waypoint": 342,
+    "timestamp": "20260116115317",
+    "sequence": "0128"
+  },
+  {
+    "filename": "DJI_20260116115328_0129_V_航点343.JPG",
+    "path": "巡检图片/DJI_20260116115328_0129_V_航点343.JPG",
+    "waypoint": 343,
+    "timestamp": "20260116115328",
+    "sequence": "0129"
+  },
+  {
+    "filename": "DJI_20260116115338_0130_V_航点344.JPG",
+    "path": "巡检图片/DJI_20260116115338_0130_V_航点344.JPG",
+    "waypoint": 344,
+    "timestamp": "20260116115338",
+    "sequence": "0130"
+  },
+  {
+    "filename": "DJI_20260116115348_0131_V_航点345.JPG",
+    "path": "巡检图片/DJI_20260116115348_0131_V_航点345.JPG",
+    "waypoint": 345,
+    "timestamp": "20260116115348",
+    "sequence": "0131"
+  },
+  {
+    "filename": "DJI_20260116115358_0132_V_航点346.JPG",
+    "path": "巡检图片/DJI_20260116115358_0132_V_航点346.JPG",
+    "waypoint": 346,
+    "timestamp": "20260116115358",
+    "sequence": "0132"
+  },
+  {
+    "filename": "DJI_20260116115409_0133_V_航点347.JPG",
+    "path": "巡检图片/DJI_20260116115409_0133_V_航点347.JPG",
+    "waypoint": 347,
+    "timestamp": "20260116115409",
+    "sequence": "0133"
+  },
+  {
+    "filename": "DJI_20260116115417_0134_V_航点348.JPG",
+    "path": "巡检图片/DJI_20260116115417_0134_V_航点348.JPG",
+    "waypoint": 348,
+    "timestamp": "20260116115417",
+    "sequence": "0134"
+  },
+  {
+    "filename": "DJI_20260116115427_0135_V_航点349.JPG",
+    "path": "巡检图片/DJI_20260116115427_0135_V_航点349.JPG",
+    "waypoint": 349,
+    "timestamp": "20260116115427",
+    "sequence": "0135"
+  },
+  {
+    "filename": "DJI_20260116115437_0136_V_航点350.JPG",
+    "path": "巡检图片/DJI_20260116115437_0136_V_航点350.JPG",
+    "waypoint": 350,
+    "timestamp": "20260116115437",
+    "sequence": "0136"
+  },
+  {
+    "filename": "DJI_20260116115447_0137_V_航点351.JPG",
+    "path": "巡检图片/DJI_20260116115447_0137_V_航点351.JPG",
+    "waypoint": 351,
+    "timestamp": "20260116115447",
+    "sequence": "0137"
+  },
+  {
+    "filename": "DJI_20260116115457_0138_V_航点352.JPG",
+    "path": "巡检图片/DJI_20260116115457_0138_V_航点352.JPG",
+    "waypoint": 352,
+    "timestamp": "20260116115457",
+    "sequence": "0138"
+  },
+  {
+    "filename": "DJI_20260116115505_0139_V_航点353.JPG",
+    "path": "巡检图片/DJI_20260116115505_0139_V_航点353.JPG",
+    "waypoint": 353,
+    "timestamp": "20260116115505",
+    "sequence": "0139"
+  },
+  {
+    "filename": "DJI_20260116115512_0140_V_航点354.JPG",
+    "path": "巡检图片/DJI_20260116115512_0140_V_航点354.JPG",
+    "waypoint": 354,
+    "timestamp": "20260116115512",
+    "sequence": "0140"
+  },
+  {
+    "filename": "DJI_20260116115521_0141_V_航点355.JPG",
+    "path": "巡检图片/DJI_20260116115521_0141_V_航点355.JPG",
+    "waypoint": 355,
+    "timestamp": "20260116115521",
+    "sequence": "0141"
+  },
+  {
+    "filename": "DJI_20260116115528_0142_V_航点356.JPG",
+    "path": "巡检图片/DJI_20260116115528_0142_V_航点356.JPG",
+    "waypoint": 356,
+    "timestamp": "20260116115528",
+    "sequence": "0142"
+  },
+  {
+    "filename": "DJI_20260116115536_0143_V_航点357.JPG",
+    "path": "巡检图片/DJI_20260116115536_0143_V_航点357.JPG",
+    "waypoint": 357,
+    "timestamp": "20260116115536",
+    "sequence": "0143"
+  },
+  {
+    "filename": "DJI_20260116115617_0144_V_航点358.JPG",
+    "path": "巡检图片/DJI_20260116115617_0144_V_航点358.JPG",
+    "waypoint": 358,
+    "timestamp": "20260116115617",
+    "sequence": "0144"
+  },
+  {
+    "filename": "DJI_20260116115647_0145_V_航点359.JPG",
+    "path": "巡检图片/DJI_20260116115647_0145_V_航点359.JPG",
+    "waypoint": 359,
+    "timestamp": "20260116115647",
+    "sequence": "0145"
+  }
+]

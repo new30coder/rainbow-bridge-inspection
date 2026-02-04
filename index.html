@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>彩虹大桥巡检监测系统</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .status-normal {
+            background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+        }
+        .status-warning {
+            background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+        }
+        .status-danger {
+            background: linear-gradient(135deg, #EF4444 0%, #DC2626 100%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+        .badge-status {
+            display: inline-flex;
+            align-items: center;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+        #model-viewer {
+            width: 100%;
+            height: 600px;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            border-radius: 12px;
+            position: relative;
+        }
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .image-card {
+            position: relative;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .image-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        .image-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        .image-card:hover img {
+            transform: scale(1.05);
+        }
+        .tab-button {
+            position: relative;
+            padding: 0.75rem 1.5rem;
+            font-weight: 600;
+            color: #64748b;
+            transition: color 0.2s ease;
+            cursor: pointer;
+        }
+        .tab-button.active {
+            color: #3b82f6;
+        }
+        .tab-button.active::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: #3b82f6;
+            border-radius: 3px 3px 0 0;
+        }
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 9999;
+            align-items: center;
+            justify-content: center;
+        }
+        .modal.active {
+            display: flex;
+        }
+        .modal-content {
+            max-width: 90vw;
+            max-height: 90vh;
+            position: relative;
+        }
+        .modal-content img {
+            max-width: 100%;
+            max-height: 90vh;
+            object-fit: contain;
+        }
+        .loading-spinner {
+            border: 4px solid rgba(255, 255, 255, 0.1);
+            border-left-color: #3b82f6;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 min-h-screen">
+    <!-- 顶部导航栏 -->
+    <nav class="bg-white border-b border-slate-200 sticky top-0 z-50 shadow-sm">
+        <div class="max-w-[1920px] mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center shadow-lg">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-slate-900">彩虹大桥巡检监测系统</h1>
+                        <p class="text-sm text-slate-500">Infrastructure Monitoring Dashboard</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-6">
+                    <div class="flex items-center gap-2 text-sm text-slate-600">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <span class="font-medium">最后更新: 2024-01-28 14:23:15</span>
+                    </div>
+                    <button onclick="refreshData()" class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors duration-200 font-medium shadow-sm">
+                        刷新数据
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 标签页导航 -->
+    <div class="bg-white border-b border-slate-200 sticky top-[73px] z-40 shadow-sm">
+        <div class="max-w-[1920px] mx-auto px-6">
+            <div class="flex items-center gap-1">
+                <button class="tab-button active" onclick="switchTab('dashboard')">
+                    <div class="flex items-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                        </svg>
+                        <span>监测仪表板</span>
+                    </div>
+                </button>
+                <button class="tab-button" onclick="switchTab('model')">
+                    <div class="flex items-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+                        </svg>
+                        <span>3D桥梁模型</span>
+                    </div>
+                </button>
+                <button class="tab-button" onclick="switchTab('images')">
+                    <div class="flex items-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                        <span>巡检图片 (358)</span>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 监测仪表板内容 -->
+    <main id="dashboard-content" class="max-w-[1920px] mx-auto px-6 py-6 space-y-6">
+        <!-- KPI 卡片区域 -->
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+            <!-- 卡片 1: 巡检完成率 -->
+            <div class="glass-card rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow duration-200">
+                <div class="flex items-start justify-between">
+                    <div>
+                        <p class="text-sm font-medium text-slate-600 mb-1">巡检完成率</p>
+                        <h3 class="text-3xl font-bold text-slate-900 mb-2">98.5%</h3>
+                        <div class="flex items-center gap-1 text-sm">
+                            <svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M12 7a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0V8.414l-4.293 4.293a1 1 0 01-1.414 0L8 10.414l-4.293 4.293a1 1 0 01-1.414-1.414l5-5a1 1 0 011.414 0L11 10.586 14.586 7H12z" clip-rule="evenodd" />
+                            </svg>
+                            <span class="text-green-600 font-semibold">+2.3%</span>
+                            <span class="text-slate-500">vs 上周</span>
+                        </div>
+                    </div>
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="mt-4 pt-4 border-t border-slate-100">
+                    <div class="flex items-center justify-between text-xs text-slate-500">
+                        <span>目标: 95%</span>
+                        <span class="font-semibold text-green-600">已达标</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 卡片 2: 发现问题 -->
+            <div class="glass-card rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow duration-200">
+                <div class="flex items-start justify-between">
+                    <div>
+                        <p class="text-sm font-medium text-slate-600 mb-1">发现问题总数</p>
+                        <h3 class="text-3xl font-bold text-slate-900 mb-2">23</h3>
+                        <div class="flex items-center gap-2 text-sm">
+                            <span class="badge-status bg-red-100 text-red-700">严重: 3</span>
+                            <span class="badge-status bg-orange-100 text-orange-700">警告: 20</span>
+                        </div>
+                    </div>
+                    <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="mt-4 pt-4 border-t border-slate-100">
+                    <div class="flex items-center justify-between text-xs text-slate-500">
+                        <span>已处理: 18</span>
+                        <span class="font-semibold text-blue-600">78%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 卡片 3: 今日巡检 -->
+            <div class="glass-card rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow duration-200">
+                <div class="flex items-start justify-between">
+                    <div>
+                        <p class="text-sm font-medium text-slate-600 mb-1">今日巡检次数</p>
+                        <h3 class="text-3xl font-bold text-slate-900 mb-2">8</h3>
+                        <div class="flex items-center gap-1 text-sm">
+                            <svg class="w-4 h-4 text-blue-500" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd" />
+                            </svg>
+                            <span class="text-slate-600">下次巡检: </span>
+                            <span class="text-blue-600 font-semibold">16:00</span>
+                        </div>
+                    </div>
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="mt-4 pt-4 border-t border-slate-100">
+                    <div class="flex items-center justify-between text-xs text-slate-500">
+                        <span>计划: 12次</span>
+                        <span class="font-semibold text-slate-700">67%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 卡片 4: 系统状态 -->
+            <div class="glass-card rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow duration-200">
+                <div class="flex items-start justify-between">
+                    <div>
+                        <p class="text-sm font-medium text-slate-600 mb-1">系统运行状态</p>
+                        <h3 class="text-3xl font-bold text-green-600 mb-2">正常</h3>
+                        <div class="flex items-center gap-1 text-sm">
+                            <div class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
+                            <span class="text-slate-600">所有监测点在线</span>
+                        </div>
+                    </div>
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="mt-4 pt-4 border-t border-slate-100">
+                    <div class="flex items-center justify-between text-xs text-slate-500">
+                        <span>运行时间: 180天</span>
+                        <span class="font-semibold text-green-600">99.9%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 主要内容区域 -->
+        <div class="grid grid-cols-1 xl:grid-cols-3 gap-6">
+            <!-- 左侧: 巡检结果列表 -->
+            <div class="xl:col-span-2 space-y-6">
+                <!-- 巡检记录表格 -->
+                <div class="glass-card rounded-xl shadow-sm">
+                    <div class="px-6 py-4 border-b border-slate-200">
+                        <div class="flex items-center justify-between">
+                            <h2 class="text-lg font-bold text-slate-900">最近巡检记录</h2>
+                            <div class="flex items-center gap-2">
+                                <button class="px-3 py-1.5 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-lg transition-colors duration-200">
+                                    全部
+                                </button>
+                                <button class="px-3 py-1.5 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-lg transition-colors duration-200">
+                                    异常
+                                </button>
+                                <button class="px-3 py-1.5 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-lg transition-colors duration-200">
+                                    正常
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full">
+                            <thead class="bg-slate-50 border-b border-slate-200">
+                                <tr>
+                                    <th class="px-6 py-3 text-left text-xs font-semibold text-slate-600 uppercase tracking-wider">巡检时间</th>
+                                    <th class="px-6 py-3 text-left text-xs font-semibold text-slate-600 uppercase tracking-wider">监测点</th>
+                                    <th class="px-6 py-3 text-left text-xs font-semibold text-slate-600 uppercase tracking-wider">巡检项目</th>
+                                    <th class="px-6 py-3 text-left text-xs font-semibold text-slate-600 uppercase tracking-wider">状态</th>
+                                    <th class="px-6 py-3 text-left text-xs font-semibold text-slate-600 uppercase tracking-wider">处理人</th>
+                                    <th class="px-6 py-3 text-right text-xs font-semibold text-slate-600 uppercase tracking-wider">操作</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100">
+                                <tr class="hover:bg-slate-50 transition-colors duration-150">
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-900">2024-01-28 14:15</td>
+                                    <td class="px-6 py-4 whitespace-nowrap">
+                                        <div class="flex items-center gap-2">
+                                            <div class="w-2 h-2 bg-blue-500 rounded-full"></div>
+                                            <span class="text-sm font-medium text-slate-900">北侧主塔</span>
+                                        </div>
+                                    </td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">结构完整性检测</td>
+                                    <td class="px-6 py-4 whitespace-nowrap">
+                                        <span class="badge-status bg-green-100 text-green-700">正常</span>
+                                    </td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">张工</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-right text-sm">
+                                        <button class="text-blue-600 hover:text-blue-800 font-medium">查看详情</button>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 transition-colors duration-150">
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-900">2024-01-28 13:45</td>
+                                    <td class="px-6 py-4 whitespace-nowrap">
+                                        <div class="flex items-center gap-2">
+                                            <div class="w-2 h-2 bg-orange-500 rounded-full"></div>
+                                            <span class="text-sm font-medium text-slate-900">中段桥面</span>
+                                        </div>
+                                    </td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">路面损伤检测</td>
+                                    <td class="px-6 py-4 whitespace-nowrap">
+                                        <span class="badge-status bg-orange-100 text-orange-700">警告</span>
+                                    </td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">李工</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-right text-sm">
+                                        <button class="text-blue-600 hover:text-blue-800 font-medium">查看详情</button>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 transition-colors duration-150">
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-900">2024-01-28 13:20</td>
+                                    <td class="px-6 py-4 whitespace-nowrap">
+                                        <div class="flex items-center gap-2">
+                                            <div class="w-2 h-2 bg-red-500 rounded-full"></div>
+                                            <span class="text-sm font-medium text-slate-900">南侧支座</span>
+                                        </div>
+                                    </td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">支座位移监测</td>
+                                    <td class="px-6 py-4 whitespace-nowrap">
+                                        <span class="badge-status bg-red-100 text-red-700">严重</span>
+                                    </td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">王工</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-right text-sm">
+                                        <button class="text-blue-600 hover:text-blue-800 font-medium">查看详情</button>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 transition-colors duration-150">
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-900">2024-01-28 12:30</td>
+                                    <td class="px-6 py-4 whitespace-nowrap">
+                                        <div class="flex items-center gap-2">
+                                            <div class="w-2 h-2 bg-blue-500 rounded-full"></div>
+                                            <span class="text-sm font-medium text-slate-900">拉索系统</span>
+                                        </div>
+                                    </td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">拉索张力检测</td>
+                                    <td class="px-6 py-4 whitespace-nowrap">
+                                        <span class="badge-status bg-green-100 text-green-700">正常</span>
+                                    </td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">张工</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-right text-sm">
+                                        <button class="text-blue-600 hover:text-blue-800 font-medium">查看详情</button>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 transition-colors duration-150">
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-900">2024-01-28 11:50</td>
+                                    <td class="px-6 py-4 whitespace-nowrap">
+                                        <div class="flex items-center gap-2">
+                                            <div class="w-2 h-2 bg-blue-500 rounded-full"></div>
+                                            <span class="text-sm font-medium text-slate-900">伸缩缝</span>
+                                        </div>
+                                    </td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">伸缩缝检测</td>
+                                    <td class="px-6 py-4 whitespace-nowrap">
+                                        <span class="badge-status bg-green-100 text-green-700">正常</span>
+                                    </td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">李工</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-right text-sm">
+                                        <button class="text-blue-600 hover:text-blue-800 font-medium">查看详情</button>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 transition-colors duration-150">
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-900">2024-01-28 11:15</td>
+                                    <td class="px-6 py-4 whitespace-nowrap">
+                                        <div class="flex items-center gap-2">
+                                            <div class="w-2 h-2 bg-orange-500 rounded-full"></div>
+                                            <span class="text-sm font-medium text-slate-900">排水系统</span>
+                                        </div>
+                                    </td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">排水管道检测</td>
+                                    <td class="px-6 py-4 whitespace-nowrap">
+                                        <span class="badge-status bg-orange-100 text-orange-700">警告</span>
+                                    </td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">王工</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-right text-sm">
+                                        <button class="text-blue-600 hover:text-blue-800 font-medium">查看详情</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="px-6 py-4 border-t border-slate-200 flex items-center justify-between">
+                        <p class="text-sm text-slate-600">显示 1-6 条，共 23 条记录</p>
+                        <div class="flex items-center gap-2">
+                            <button class="px-3 py-1.5 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-lg transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed" disabled>
+                                上一页
+                            </button>
+                            <button class="px-3 py-1.5 text-sm font-medium bg-blue-600 text-white rounded-lg">1</button>
+                            <button class="px-3 py-1.5 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-lg transition-colors duration-200">2</button>
+                            <button class="px-3 py-1.5 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-lg transition-colors duration-200">3</button>
+                            <button class="px-3 py-1.5 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-lg transition-colors duration-200">
+                                下一页
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 趋势图表 -->
+                <div class="glass-card rounded-xl p-6 shadow-sm">
+                    <h2 class="text-lg font-bold text-slate-900 mb-4">问题趋势分析（最近7天）</h2>
+                    <div class="h-64 flex items-end justify-between gap-3">
+                        <div class="flex-1 flex flex-col items-center gap-2">
+                            <div class="w-full bg-gradient-to-t from-blue-500 to-blue-400 rounded-t-lg shadow-sm" style="height: 45%"></div>
+                            <span class="text-xs font-medium text-slate-600">01-22</span>
+                            <span class="text-xs text-slate-500">2个</span>
+                        </div>
+                        <div class="flex-1 flex flex-col items-center gap-2">
+                            <div class="w-full bg-gradient-to-t from-blue-500 to-blue-400 rounded-t-lg shadow-sm" style="height: 60%"></div>
+                            <span class="text-xs font-medium text-slate-600">01-23</span>
+                            <span class="text-xs text-slate-500">3个</span>
+                        </div>
+                        <div class="flex-1 flex flex-col items-center gap-2">
+                            <div class="w-full bg-gradient-to-t from-orange-500 to-orange-400 rounded-t-lg shadow-sm" style="height: 75%"></div>
+                            <span class="text-xs font-medium text-slate-600">01-24</span>
+                            <span class="text-xs text-slate-500">4个</span>
+                        </div>
+                        <div class="flex-1 flex flex-col items-center gap-2">
+                            <div class="w-full bg-gradient-to-t from-blue-500 to-blue-400 rounded-t-lg shadow-sm" style="height: 50%"></div>
+                            <span class="text-xs font-medium text-slate-600">01-25</span>
+                            <span class="text-xs text-slate-500">2个</span>
+                        </div>
+                        <div class="flex-1 flex flex-col items-center gap-2">
+                            <div class="w-full bg-gradient-to-t from-green-500 to-green-400 rounded-t-lg shadow-sm" style="height: 30%"></div>
+                            <span class="text-xs font-medium text-slate-600">01-26</span>
+                            <span class="text-xs text-slate-500">1个</span>
+                        </div>
+                        <div class="flex-1 flex flex-col items-center gap-2">
+                            <div class="w-full bg-gradient-to-t from-orange-500 to-orange-400 rounded-t-lg shadow-sm" style="height: 85%"></div>
+                            <span class="text-xs font-medium text-slate-600">01-27</span>
+                            <span class="text-xs text-slate-500">5个</span>
+                        </div>
+                        <div class="flex-1 flex flex-col items-center gap-2">
+                            <div class="w-full bg-gradient-to-t from-red-500 to-red-400 rounded-t-lg shadow-sm" style="height: 100%"></div>
+                            <span class="text-xs font-medium text-slate-600">01-28</span>
+                            <span class="text-xs text-slate-500">6个</span>
+                        </div>
+                    </div>
+                    <div class="mt-6 flex items-center justify-center gap-6">
+                        <div class="flex items-center gap-2">
+                            <div class="w-3 h-3 bg-green-500 rounded"></div>
+                            <span class="text-sm text-slate-600">正常 (0-2)</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <div class="w-3 h-3 bg-blue-500 rounded"></div>
+                            <span class="text-sm text-slate-600">一般 (3-4)</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <div class="w-3 h-3 bg-orange-500 rounded"></div>
+                            <span class="text-sm text-slate-600">警告 (5-6)</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <div class="w-3 h-3 bg-red-500 rounded"></div>
+                            <span class="text-sm text-slate-600">严重 (7+)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 右侧: 监测点状态和快速操作 -->
+            <div class="space-y-6">
+                <!-- 监测点状态 -->
+                <div class="glass-card rounded-xl p-6 shadow-sm">
+                    <h2 class="text-lg font-bold text-slate-900 mb-4">监测点状态</h2>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between p-3 bg-green-50 rounded-lg border border-green-200">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 bg-green-500 rounded-lg flex items-center justify-center">
+                                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-semibold text-slate-900">北侧主塔</p>
+                                    <p class="text-xs text-slate-600">最后检测: 14:15</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold text-green-700">正常</span>
+                        </div>
+
+                        <div class="flex items-center justify-between p-3 bg-orange-50 rounded-lg border border-orange-200">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center">
+                                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-semibold text-slate-900">中段桥面</p>
+                                    <p class="text-xs text-slate-600">最后检测: 13:45</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold text-orange-700">警告</span>
+                        </div>
+
+                        <div class="flex items-center justify-between p-3 bg-red-50 rounded-lg border border-red-200">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 bg-red-500 rounded-lg flex items-center justify-center animate-pulse">
+                                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-semibold text-slate-900">南侧支座</p>
+                                    <p class="text-xs text-slate-600">最后检测: 13:20</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold text-red-700">严重</span>
+                        </div>
+
+                        <div class="flex items-center justify-between p-3 bg-green-50 rounded-lg border border-green-200">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 bg-green-500 rounded-lg flex items-center justify-center">
+                                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-semibold text-slate-900">拉索系统</p>
+                                    <p class="text-xs text-slate-600">最后检测: 12:30</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold text-green-700">正常</span>
+                        </div>
+
+                        <div class="flex items-center justify-between p-3 bg-green-50 rounded-lg border border-green-200">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 bg-green-500 rounded-lg flex items-center justify-center">
+                                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-semibold text-slate-900">伸缩缝</p>
+                                    <p class="text-xs text-slate-600">最后检测: 11:50</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold text-green-700">正常</span>
+                        </div>
+
+                        <div class="flex items-center justify-between p-3 bg-orange-50 rounded-lg border border-orange-200">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center">
+                                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-semibold text-slate-900">排水系统</p>
+                                    <p class="text-xs text-slate-600">最后检测: 11:15</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold text-orange-700">警告</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 快速操作 -->
+                <div class="glass-card rounded-xl p-6 shadow-sm">
+                    <h2 class="text-lg font-bold text-slate-900 mb-4">快速操作</h2>
+                    <div class="space-y-3">
+                        <button class="w-full px-4 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors duration-200 font-medium flex items-center justify-center gap-2 shadow-sm">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+                            </svg>
+                            创建新巡检任务
+                        </button>
+                        <button class="w-full px-4 py-3 bg-white text-slate-700 border border-slate-300 rounded-lg hover:bg-slate-50 transition-colors duration-200 font-medium flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                            </svg>
+                            导出巡检报告
+                        </button>
+                        <button class="w-full px-4 py-3 bg-white text-slate-700 border border-slate-300 rounded-lg hover:bg-slate-50 transition-colors duration-200 font-medium flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                            </svg>
+                            系统设置
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 统计信息 -->
+                <div class="glass-card rounded-xl p-6 shadow-sm">
+                    <h2 class="text-lg font-bold text-slate-900 mb-4">本月统计</h2>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-sm font-medium text-slate-600">巡检完成进度</span>
+                                <span class="text-sm font-bold text-blue-600">87/100</span>
+                            </div>
+                            <div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-blue-500 to-blue-600 rounded-full" style="width: 87%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-sm font-medium text-slate-600">问题处理率</span>
+                                <span class="text-sm font-bold text-green-600">78/100</span>
+                            </div>
+                            <div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-green-500 to-green-600 rounded-full" style="width: 78%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-sm font-medium text-slate-600">系统在线率</span>
+                                <span class="text-sm font-bold text-green-600">99.9%</span>
+                            </div>
+                            <div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-green-500 to-green-600 rounded-full" style="width: 99.9%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 3D模型内容 -->
+    <main id="model-content" class="max-w-[1920px] mx-auto px-6 py-6 space-y-6" style="display: none;">
+        <div class="glass-card rounded-xl p-6 shadow-sm">
+            <div class="flex items-center justify-between mb-6">
+                <div>
+                    <h2 class="text-2xl font-bold text-slate-900">彩虹大桥 3D 点云模型</h2>
+                    <p class="text-sm text-slate-600 mt-1">使用鼠标拖拽旋转，滚轮缩放，右键平移视角</p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <button onclick="resetCamera()" class="px-4 py-2 bg-slate-600 text-white rounded-lg hover:bg-slate-700 transition-colors duration-200 font-medium">
+                        重置视角
+                    </button>
+                    <button onclick="togglePoints()" class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors duration-200 font-medium">
+                        切换显示
+                    </button>
+                </div>
+            </div>
+            <div id="model-viewer">
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <div class="text-center">
+                        <div class="loading-spinner mx-auto mb-4"></div>
+                        <p class="text-white text-lg">正在加载3D模型...</p>
+                        <p class="text-slate-400 text-sm mt-2">模型文件较大，请稍候</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div class="p-4 bg-slate-50 rounded-lg">
+                    <p class="text-sm text-slate-600 mb-1">模型格式</p>
+                    <p class="text-lg font-bold text-slate-900">PLY 点云</p>
+                </div>
+                <div class="p-4 bg-slate-50 rounded-lg">
+                    <p class="text-sm text-slate-600 mb-1">文件大小</p>
+                    <p class="text-lg font-bold text-slate-900">17.1 MB</p>
+                </div>
+                <div class="p-4 bg-slate-50 rounded-lg">
+                    <p class="text-sm text-slate-600 mb-1">采集日期</p>
+                    <p class="text-lg font-bold text-slate-900">2024-01-21</p>
+                </div>
+                <div class="p-4 bg-slate-50 rounded-lg">
+                    <p class="text-sm text-slate-600 mb-1">点云数量</p>
+                    <p class="text-lg font-bold text-slate-900">估算中...</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 巡检图片内容 -->
+    <main id="images-content" class="max-w-[1920px] mx-auto px-6 py-6 space-y-6" style="display: none;">
+        <div class="glass-card rounded-xl p-6 shadow-sm">
+            <div class="flex items-center justify-between mb-6">
+                <div>
+                    <h2 class="text-2xl font-bold text-slate-900">无人机巡检图片</h2>
+                    <p class="text-sm text-slate-600 mt-1">共358张航拍图片，按航点顺序排列</p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="relative">
+                        <input type="text" id="image-search" placeholder="搜索航点..." class="pl-10 pr-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                        <svg class="w-5 h-5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </div>
+                    <select id="image-filter" class="px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                        <option value="all">全部图片</option>
+                        <option value="1-50">航点 1-50</option>
+                        <option value="51-100">航点 51-100</option>
+                        <option value="101-150">航点 101-150</option>
+                        <option value="151-200">航点 151-200</option>
+                        <option value="201-250">航点 201-250</option>
+                        <option value="251-359">航点 251-359</option>
+                    </select>
+                    <button onclick="document.getElementById('file-upload').click()" class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors duration-200 font-medium flex items-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+                        </svg>
+                        上传图片
+                    </button>
+                    <input type="file" id="file-upload" accept="image/*" multiple style="display: none;" onchange="handleFileUpload(event)">
+                </div>
+            </div>
+
+            <div id="images-grid" class="image-grid">
+                <!-- 图片将通过 JavaScript 动态加载 -->
+            </div>
+
+            <div id="images-loading" class="text-center py-12">
+                <div class="loading-spinner mx-auto mb-4"></div>
+                <p class="text-slate-600">正在加载图片...</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- 图片模态框 -->
+    <div id="image-modal" class="modal">
+        <div class="modal-content">
+            <button onclick="closeModal()" class="absolute top-4 right-4 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center transition-colors duration-200 z-10">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+            <button onclick="prevImage()" class="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center transition-colors duration-200">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+                </svg>
+            </button>
+            <button onclick="nextImage()" class="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center transition-colors duration-200">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                </svg>
+            </button>
+            <img id="modal-image" src="" alt="">
+            <div class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-black/70 text-white px-6 py-3 rounded-full">
+                <p id="modal-caption" class="text-sm font-medium"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="max-w-[1920px] mx-auto px-6 py-6 mt-12">
+        <div class="glass-card rounded-xl p-6 shadow-sm">
+            <div class="flex items-center justify-between">
+                <p class="text-sm text-slate-600">© 2024 彩虹大桥巡检监测系统 | 版本 v2.3.1</p>
+                <div class="flex items-center gap-6 text-sm text-slate-600">
+                    <a href="#" class="hover:text-blue-600 transition-colors duration-200">使用帮助</a>
+                    <a href="#" class="hover:text-blue-600 transition-colors duration-200">技术支持</a>
+                    <a href="#" class="hover:text-blue-600 transition-colors duration-200">关于我们</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module">
+        import * as THREE from 'three';
+        import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+        import { PLYLoader } from 'three/addons/loaders/PLYLoader.js';
+
+        // 全局变量
+        let scene, camera, renderer, controls, pointCloud;
+        let currentTab = 'dashboard';
+        let images = [];
+        let currentImageIndex = 0;
+        let allImages = [];
+
+        // 从JSON加载图片列表
+        async function loadImageList() {
+            try {
+                const response = await fetch('images-list.json');
+                allImages = await response.json();
+                console.log(`Loaded ${allImages.length} images from JSON`);
+            } catch (error) {
+                console.error('Failed to load images-list.json:', error);
+                // 降级：使用预生成的列表
+                allImages = generateImageList();
+            }
+        }
+
+        // 预加载图片列表
+        loadImageList();
+
+        // 标签页切换
+        window.switchTab = function(tab) {
+            currentTab = tab;
+            document.querySelectorAll('.tab-button').forEach(btn => btn.classList.remove('active'));
+            event.target.closest('.tab-button').classList.add('active');
+
+            document.getElementById('dashboard-content').style.display = tab === 'dashboard' ? 'block' : 'none';
+            document.getElementById('model-content').style.display = tab === 'model' ? 'block' : 'none';
+            document.getElementById('images-content').style.display = tab === 'images' ? 'block' : 'none';
+
+            if (tab === 'model' && !scene) {
+                initThreeJS();
+            } else if (tab === 'images' && images.length === 0) {
+                loadImages();
+            }
+        };
+
+        // 生成图片列表
+        function generateImageList() {
+            const imgs = [];
+            const patterns = [
+                { prefix: 'DJI_20260116', start: 104939, count: 103, waypoint: 1 },
+                { prefix: 'DJI_20260116', start: 110937, count: 111, waypoint: 104 },
+                { prefix: 'DJI_20260116', start: 113454, count: 145, waypoint: 215 }
+            ];
+
+            patterns.forEach(pattern => {
+                for (let i = 0; i < pattern.count; i++) {
+                    const time = pattern.start + (i * 8 + (i % 5));
+                    const waypoint = pattern.waypoint + i;
+                    const filename = `DJI_${pattern.prefix.slice(4)}${String(time).padStart(6, '0')}_${String(i + 1).padStart(4, '0')}_V_航点${waypoint}.JPG`;
+                    imgs.push({
+                        filename: filename,
+                        path: `巡检图片/${filename}`,
+                        waypoint: waypoint
+                    });
+                }
+            });
+
+            return imgs;
+        }
+
+        // 初始化 Three.js
+        function initThreeJS() {
+            const container = document.getElementById('model-viewer');
+            container.innerHTML = '<div class="absolute inset-0 flex items-center justify-center"><div class="text-center"><div class="loading-spinner mx-auto mb-4"></div><p class="text-white text-lg">正在加载3D模型...</p></div></div>';
+
+            // 场景
+            scene = new THREE.Scene();
+            scene.background = new THREE.Color(0x0f172a);
+
+            // 相机
+            camera = new THREE.PerspectiveCamera(75, container.clientWidth / container.clientHeight, 0.1, 1000);
+            camera.position.set(0, 50, 100);
+
+            // 渲染器
+            renderer = new THREE.WebGLRenderer({ antialias: true });
+            renderer.setSize(container.clientWidth, container.clientHeight);
+            renderer.setPixelRatio(window.devicePixelRatio);
+            container.innerHTML = '';
+            container.appendChild(renderer.domElement);
+
+            // 控制器
+            controls = new OrbitControls(camera, renderer.domElement);
+            controls.enableDamping = true;
+            controls.dampingFactor = 0.05;
+            controls.screenSpacePanning = false;
+            controls.minDistance = 10;
+            controls.maxDistance = 500;
+
+            // 光源
+            const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+            scene.add(ambientLight);
+            const directionalLight = new THREE.DirectionalLight(0xffffff, 0.8);
+            directionalLight.position.set(50, 50, 50);
+            scene.add(directionalLight);
+
+            // 网格辅助线
+            const gridHelper = new THREE.GridHelper(200, 20, 0x3b82f6, 0x1e293b);
+            scene.add(gridHelper);
+
+            // 加载 PLY 模型
+            const loader = new PLYLoader();
+            loader.load(
+                '桥梁模型/Rainbow_bridge - Cloud.ply',
+                function(geometry) {
+                    geometry.computeVertexNormals();
+
+                    const material = new THREE.PointsMaterial({
+                        size: 0.5,
+                        vertexColors: true,
+                        sizeAttenuation: true
+                    });
+
+                    pointCloud = new THREE.Points(geometry, material);
+
+                    // 居中模型
+                    geometry.center();
+
+                    scene.add(pointCloud);
+
+                    // 自动调整相机位置
+                    const box = new THREE.Box3().setFromObject(pointCloud);
+                    const center = box.getCenter(new THREE.Vector3());
+                    const size = box.getSize(new THREE.Vector3());
+                    const maxDim = Math.max(size.x, size.y, size.z);
+                    const fov = camera.fov * (Math.PI / 180);
+                    let cameraZ = Math.abs(maxDim / 2 / Math.tan(fov / 2));
+                    cameraZ *= 1.5;
+
+                    camera.position.set(center.x, center.y + maxDim * 0.5, center.z + cameraZ);
+                    camera.lookAt(center);
+                    controls.target.copy(center);
+                    controls.update();
+
+                    console.log('模型加载成功，点数:', geometry.attributes.position.count);
+                },
+                function(xhr) {
+                    const percentComplete = (xhr.loaded / xhr.total) * 100;
+                    console.log('加载进度: ' + Math.round(percentComplete) + '%');
+                },
+                function(error) {
+                    console.error('模型加载失败:', error);
+                    container.innerHTML = '<div class="absolute inset-0 flex items-center justify-center"><div class="text-center"><svg class="w-16 h-16 text-red-400 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg><p class="text-white text-lg">模型加载失败</p><p class="text-slate-400 text-sm mt-2">请检查文件路径是否正确</p></div></div>';
+                }
+            );
+
+            // 动画循环
+            function animate() {
+                requestAnimationFrame(animate);
+                controls.update();
+                renderer.render(scene, camera);
+            }
+            animate();
+
+            // 响应窗口大小变化
+            window.addEventListener('resize', () => {
+                if (currentTab === 'model') {
+                    camera.aspect = container.clientWidth / container.clientHeight;
+                    camera.updateProjectionMatrix();
+                    renderer.setSize(container.clientWidth, container.clientHeight);
+                }
+            });
+        }
+
+        // 重置相机
+        window.resetCamera = function() {
+            if (camera && controls && pointCloud) {
+                const box = new THREE.Box3().setFromObject(pointCloud);
+                const center = box.getCenter(new THREE.Vector3());
+                const size = box.getSize(new THREE.Vector3());
+                const maxDim = Math.max(size.x, size.y, size.z);
+                const fov = camera.fov * (Math.PI / 180);
+                let cameraZ = Math.abs(maxDim / 2 / Math.tan(fov / 2));
+                cameraZ *= 1.5;
+
+                camera.position.set(center.x, center.y + maxDim * 0.5, center.z + cameraZ);
+                camera.lookAt(center);
+                controls.target.copy(center);
+                controls.update();
+            }
+        };
+
+        // 切换点显示
+        window.togglePoints = function() {
+            if (pointCloud) {
+                pointCloud.visible = !pointCloud.visible;
+            }
+        };
+
+        // 加载图片
+        function loadImages() {
+            images = allImages;
+            renderImages(images);
+        }
+
+        // 渲染图片网格
+        function renderImages(imgList) {
+            const grid = document.getElementById('images-grid');
+            const loading = document.getElementById('images-loading');
+
+            loading.style.display = 'block';
+            grid.innerHTML = '';
+
+            setTimeout(() => {
+                imgList.forEach((img, index) => {
+                    const card = document.createElement('div');
+                    card.className = 'image-card glass-card';
+                    card.innerHTML = `
+                        <img src="${img.path}" alt="航点${img.waypoint}" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23e2e8f0%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%22%2364748b%22 font-size=%2216%22%3E图片加载失败%3C/text%3E%3C/svg%3E'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+                            <div class="text-white">
+                                <p class="font-bold text-lg">航点 ${img.waypoint}</p>
+                                <p class="text-sm text-slate-300">${img.filename.split('_')[1]}</p>
+                            </div>
+                        </div>
+                    `;
+                    card.onclick = () => openModal(index, imgList);
+                    grid.appendChild(card);
+                });
+
+                loading.style.display = 'none';
+            }, 300);
+        }
+
+        // 打开模态框
+        function openModal(index, imgList) {
+            currentImageIndex = index;
+            images = imgList;
+            const modal = document.getElementById('image-modal');
+            const modalImage = document.getElementById('modal-image');
+            const modalCaption = document.getElementById('modal-caption');
+
+            modalImage.src = imgList[index].path;
+            modalCaption.textContent = `航点 ${imgList[index].waypoint} - ${index + 1}/${imgList.length}`;
+            modal.classList.add('active');
+        }
+
+        // 关闭模态框
+        window.closeModal = function() {
+            document.getElementById('image-modal').classList.remove('active');
+        };
+
+        // 上一张图片
+        window.prevImage = function() {
+            currentImageIndex = (currentImageIndex - 1 + images.length) % images.length;
+            const modalImage = document.getElementById('modal-image');
+            const modalCaption = document.getElementById('modal-caption');
+            modalImage.src = images[currentImageIndex].path;
+            modalCaption.textContent = `航点 ${images[currentImageIndex].waypoint} - ${currentImageIndex + 1}/${images.length}`;
+        };
+
+        // 下一张图片
+        window.nextImage = function() {
+            currentImageIndex = (currentImageIndex + 1) % images.length;
+            const modalImage = document.getElementById('modal-image');
+            const modalCaption = document.getElementById('modal-caption');
+            modalImage.src = images[currentImageIndex].path;
+            modalCaption.textContent = `航点 ${images[currentImageIndex].waypoint} - ${currentImageIndex + 1}/${images.length}`;
+        };
+
+        // 键盘导航
+        document.addEventListener('keydown', (e) => {
+            const modal = document.getElementById('image-modal');
+            if (modal.classList.contains('active')) {
+                if (e.key === 'Escape') closeModal();
+                if (e.key === 'ArrowLeft') prevImage();
+                if (e.key === 'ArrowRight') nextImage();
+            }
+        });
+
+        // 图片搜索
+        document.getElementById('image-search').addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            const filtered = allImages.filter(img =>
+                img.waypoint.toString().includes(searchTerm) ||
+                img.filename.toLowerCase().includes(searchTerm)
+            );
+            renderImages(filtered);
+        });
+
+        // 图片筛选
+        document.getElementById('image-filter').addEventListener('change', (e) => {
+            const filter = e.target.value;
+            let filtered = allImages;
+
+            if (filter !== 'all') {
+                const [start, end] = filter.split('-').map(Number);
+                filtered = allImages.filter(img => img.waypoint >= start && img.waypoint <= end);
+            }
+
+            renderImages(filtered);
+        });
+
+        // 文件上传
+        window.handleFileUpload = function(event) {
+            const files = event.target.files;
+            if (files.length > 0) {
+                alert(`已选择 ${files.length} 个文件。上传功能需要后端服务器支持。`);
+                // 这里可以添加实际的上传逻辑
+            }
+        };
+
+        // 刷新数据
+        window.refreshData = function() {
+            location.reload();
+        };
+
+        // 关闭模态框（点击背景）
+        document.getElementById('image-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
